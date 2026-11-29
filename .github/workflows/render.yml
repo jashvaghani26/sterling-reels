@@ -9,21 +9,31 @@ concurrency: render
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q -r requirements.txt
-      - name: Render any spec without a matching reel
+      - run: pip install -q -r requirements.txt && npm i -g hyperframes@0.9.106 && hyperframes telemetry disable || true
+      - name: Render (HyperFrames first, built-in engine as fallback)
+        env: { HF_BIN: hyperframes }
         run: |
-          mkdir -p reels
+          mkdir -p reels logs
           for f in specs/*.json; do
             id=$(basename "$f" .json)
             [ -f "reels/$id.mp4" ] && continue
-            python reel.py "$f" "reels/$id.mp4" || echo "FAILED $id"
+            if grep -q '"lines"' "$f"; then
+              python hf_build.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 \
+                || { echo "hyperframes failed, using fallback" >> "logs/$id.txt"; python reel2.py "$f" "reels/$id.mp4" >> "logs/$id.txt" 2>&1; } \
+                || echo "FAILED $id" >> "logs/$id.txt"
+            else
+              python reel.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 || echo "FAILED $id" >> "logs/$id.txt"
+            fi
+            tail -3 "logs/$id.txt"
           done
       - name: Commit reels
         run: |
           git config user.name "sterling-bot"; git config user.email "bot@users.noreply.github.com"
-          git add reels/*.mp4 2>/dev/null || true
+          git add reels/*.mp4 logs/*.txt 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "render reels" && git pull --rebase && git push)
