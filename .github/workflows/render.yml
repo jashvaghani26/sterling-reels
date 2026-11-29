@@ -1,0 +1,28 @@
+name: render-reels
+on:
+  push:
+    paths: ['specs/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - name: Render any spec without a matching reel
+        run: |
+          for f in specs/*.json; do
+            id=$(basename "$f" .json)
+            [ -f "reels/$id.mp4" ] && continue
+            python reel.py "$f" "reels/$id.mp4" || echo "FAILED $id"
+          done
+      - name: Commit reels
+        run: |
+          git config user.name "sterling-bot"; git config user.email "bot@users.noreply.github.com"
+          git add reels/*.mp4 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "render reels" && git pull --rebase && git push)
