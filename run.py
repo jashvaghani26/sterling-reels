@@ -97,7 +97,8 @@ def _renderer():
     ns = {'__name__': 'render_v3', '__file__': p}
     try:
         import IPython.display as _d; _d.display = lambda *a, **k: None
-    except Exception: pass; exec(open(p).read(), ns); return ns['render']
+    except Exception: pass
+    exec(open(p).read(), ns); return ns['render']
 
 def _upload(path):
     r, e = upload_local_file(path)
