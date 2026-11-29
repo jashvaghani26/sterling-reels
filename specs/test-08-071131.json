@@ -1,0 +1,1 @@
+{"seed": 2, "lines": [{"type": "title", "say": "This is a pipeline test.", "text": "Pipeline test."}, {"type": "cap", "say": "Footage line with a photo.", "text": "footage|test", "media": "https://images.unsplash.com/photo-1638517747423-783496b1d2e0?q=85&fm=jpg&w=1600"}, {"type": "title", "say": "Missing footage becomes a card.", "text": "Card"}]}
