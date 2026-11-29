@@ -9,6 +9,16 @@ Each scheduled run follows these steps exactly. Spend effort on the research, th
 - Never screenshot, download the reel or inspect frames. GitHub renders it; just poll the URL with HEAD requests.
 - Run Composio calls with `sync_response_to_workbench:false` and keep reasoning short. Final reply: 1 line.
 
+## Virality (posts and reels)
+- **Hook in the first 1 second / first line:** use a number, a contradiction or a "this changes X" claim. Never open with a logo or a greeting.
+- **Caption formula:** a hook line (≤10 words, 1 emoji max) → 3–5 short value lines with the numbers → a question that drives comments ("Would you buy one? Yes/No 👇") → "Save 📌 & share with someone who ___" → "Follow @sterling.insights for daily business news" → a "Sources:" line.
+- **Hashtags (12–15, as the last block):** 3 big (#business #finance #india), 5 mid-size topic tags (e.g. #stockmarketindia #startupindia #renewableenergy), 4 niche tags (company/sector/event), and #sterlingnews. Rotate them; don't reuse an identical set within a day.
+- **Keyword SEO:** put 2–3 search keywords naturally into the caption's first 2 lines and into alt_text.
+- **Reels:** keep on-screen text big and centred, give every beat a visual change at least every 2 s, keep the loop seamless (the ending line connects back to the hook), set `share_to_feed:true` and use `thumb_offset` on the strongest frame (≈1500 ms).
+- **Posts:** the cover must work alone. Slide 2 must give a reason to swipe, and the last slide is a save/share CTA (auto FOLLOW slide).
+- **Trend-jacking:** if a story is trending (big results, IPO day, budget, a viral launch), cover it that same slot with the angle "what it means for you".
+- **After publishing:** post one first comment that adds an extra fact plus a question, via `INSTAGRAM_POST_IG_COMMENT` or a similar comment tool if available. Skip it if no such tool exists.
+
 ## 0. Guardrails
 - Account: Instagram @sterling.insights, via Composio `INSTAGRAM_*` tools (ig_user_id "me").
 - Free sources only: Adobe Stock with `pricing:"free"`, Unsplash, and original music and SFX made by the engine. Never spend money.
