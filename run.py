@@ -5,7 +5,10 @@ Load with:  exec(requests.get('https://raw.githubusercontent.com/jashvaghani26/s
   post_publish(date, key, photo_url=None)  -> dict
 `slot_override` (a full slot dict) can replace the plan's slot for breaking news.
 """
-import json, time, base64, os, requests, datetime
+import json, time, base64, os, requests, datetime, io, contextlib
+_rct = run_composio_tool
+def run_composio_tool(slug, args):  # silence schema dumps to save tokens
+    with contextlib.redirect_stdout(io.StringIO()): return _rct(slug, args)
 OWNER, REPO = 'jashvaghani26', 'sterling-reels'
 RAW = f'https://raw.githubusercontent.com/{OWNER}/{REPO}/main/'
 
@@ -67,7 +70,7 @@ def reel_submit(date, key, media, slot_override=None):
                 txt = l.get('text', '').replace('|', ' ').strip() or l.get('say', '')
                 l = {'type': 'title', 'say': l.get('say', ''), 'text': txt}
         lines.append(l)
-    sid = f"{date.replace('-', '')}-{key}-{datetime.datetime.utcnow().strftime('%H%M%S')}"
+    sid = f"{date.replace('-', '')}-{key}-{datetime.datetime.now(datetime.timezone.utc).strftime('%H%M%S')}"
     _gh_write({f'specs/{sid}.json': json.dumps({'seed': s.get('seed', 7), 'lines': lines}, ensure_ascii=False)}, f'spec {sid}')
     return sid
 
@@ -91,7 +94,10 @@ def _renderer():
     p = '/mnt/files/sterling/render_v3.py'
     if not os.path.exists(p):
         os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w').write(requests.get(RAW + 'render_v3.py', timeout=30).text)
-    ns = {'__name__': 'render_v3'}; exec(open(p).read(), ns); return ns['render']
+    ns = {'__name__': 'render_v3', '__file__': p}
+    try:
+        import IPython.display as _d; _d.display = lambda *a, **k: None
+    except Exception: pass; exec(open(p).read(), ns); return ns['render']
 
 def _upload(path):
     r, e = upload_local_file(path)
