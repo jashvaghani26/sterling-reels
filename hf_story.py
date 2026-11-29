@@ -80,7 +80,12 @@ def build(spec, out_mp4, wd=None):
         st, d, t = round(cuts[i], 3), l['dur'], l.get('type', 'word'); e = html.escape; inner = ''
         if l.get('media'):
             raw = f'{wd}/a/src{i}'; fetch(l['media'], raw)
-            sh(f'ffmpeg -y -ss {l.get("ss", 0.5)} -i "{raw}" -t {d + 0.3} -an -vf "scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p "{wd}/a/c{i}.mp4"')
+            is_img = open(raw, 'rb').read(4)[:3] in (b'\xff\xd8\xff', b'\x89PN', b'RIF')
+            if is_img:  # still photo -> slow push-in clip
+                n = int((d + 0.3) * 30)
+                sh(f'ffmpeg -y -loop 1 -i "{raw}" -t {d + 0.3} -an -vf "scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},zoompan=z=\'1+0.08*on/{n}\':x=\'iw/2-(iw/zoom/2)\':y=\'ih/2-(ih/zoom/2)\':d=1:s={W}x{H}:fps=30" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p "{wd}/a/c{i}.mp4"')
+            else:
+                sh(f'ffmpeg -y -ss {l.get("ss", 0.5)} -i "{raw}" -t {d + 0.3} -an -vf "scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p "{wd}/a/c{i}.mp4"')
             sh(f'ffmpeg -y -ss 0.4 -i "{wd}/a/c{i}.mp4" -frames:v 1 -vf scale=360:640 "{wd}/a/f{i}.jpg"')
         if t == 'title':
             words = ''.join(f'<span class="w{i}">{e(w)}</span>' for w in l['text'].split())

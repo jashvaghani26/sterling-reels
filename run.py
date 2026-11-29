@@ -113,7 +113,13 @@ def post_publish(date, key, photo_url=None, slot_override=None, dry_run=False):
             fp = f'/tmp/photo_{key}.jpg'; open(fp, 'wb').write(requests.get(photo_url, timeout=60).content); spec['photo'] = fp
         except Exception: spec['photo'] = None
     if s.get('format') != 'carousel': spec.pop('slides', None)
-    paths = _renderer()(spec, f'/tmp/out_{key}')
+    _renderer(); sp = f'/tmp/spec_{key}.json'; json.dump(spec, open(sp, 'w'))
+    import subprocess, sys  # render in a subprocess so no images stream into the model context
+    code = ("import json,sys;ns={'__name__':'r','__file__':'/mnt/files/sterling/render_v3.py'};"
+            "exec(open(ns['__file__']).read(),ns);print(json.dumps(ns['render'](json.load(open(sys.argv[1])),sys.argv[2])))")
+    pr = subprocess.run([sys.executable, '-c', code, sp, f'/tmp/out_{key}'], capture_output=True, text=True, timeout=170)
+    if pr.returncode: raise RuntimeError('render failed: ' + pr.stderr[-500:])
+    paths = json.loads(pr.stdout.strip().split('\n')[-1])
     if dry_run: return paths
     files = [_upload(p) for p in paths]; cap = _caption(s); alt = s.get('alt_text', s.get('topic', ''))[:990]
     cid = None
