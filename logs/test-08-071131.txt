@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/runner/work/sterling-reels/sterling-reels/hf_story.py", line 139, in <module>
+    print(build(json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None))
+          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sterling-reels/sterling-reels/hf_story.py", line 84, in build
+    sh(f'ffmpeg -y -ss 0.4 -i "{wd}/a/c{i}.mp4" -frames:v 1 -vf scale=360:640 "{wd}/a/f{i}.jpg"')
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sterling-reels/sterling-reels/reel.py", line 28, in sh
+    def sh(cmd): subprocess.run(cmd.replace('ffmpeg ', f'"{FFM}" ', 1), shell=True, check=True, capture_output=True)
+                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '"ffmpeg" -y -ss 0.4 -i "/tmp/tmphw_3dqo3/a/c1.mp4" -frames:v 1 -vf scale=360:640 "/tmp/tmphw_3dqo3/a/f1.jpg"' returned non-zero exit status 234.
+story render failed, using fallback
+('reels/test-08-071131.mp4', 4.357210884353742)
