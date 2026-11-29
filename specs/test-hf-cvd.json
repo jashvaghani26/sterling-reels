@@ -1,0 +1,73 @@
+{
+ "seed": 5,
+ "lines": [
+  {
+   "say": "A real diamond takes a billion years to form, deep inside the Earth.",
+   "text": "takes|a billion years",
+   "media": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/03/85/60/14/F_385601490_3zmDHYQJV6RUhPjKb2CpVy72gBh8SagM.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060534Z&X-Amz-Expires=3600&X-Amz-Signature=b2556d360a7e42c17c8104264bf2fa745035559600b7f9585063ed9af8a3e84e&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_385601490_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 2
+  },
+  {
+   "say": "But in Surat, it now takes just a few weeks.",
+   "text": "now it takes|weeks.",
+   "media": "card:#0E1A3A",
+   "ss": 0
+  },
+  {
+   "say": "Welcome to lab grown diamonds.",
+   "text": "welcome to|lab grown.",
+   "media": "card:#E8E1D6",
+   "ss": 0,
+   "card_fg": "#1B2A6B"
+  },
+  {
+   "say": "A tiny diamond seed goes into a sealed reactor.",
+   "text": "a tiny|diamond seed",
+   "media": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/03/20/12/40/F_320124099_N179vVitrXbwl7bc5E8SZyhNYYpVA1yO.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060526Z&X-Amz-Expires=3600&X-Amz-Signature=95b2b75391e90f3717bffbbd1616e9e03c092823821dc54f31fbda27c6751298&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_320124099_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 3
+  },
+  {
+   "say": "Methane gas is heated into glowing plasma.",
+   "text": "heated into|plasma.",
+   "media": "card:#0E1A3A",
+   "ss": 0
+  },
+  {
+   "say": "Carbon atoms rain down and stack, layer by layer.",
+   "text": "layer by|layer.",
+   "media": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/29/83/65/H1080_F_429836583_yDfwUgyvEDLMHmSlZHrdVgQdNlXrL2iA.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060533Z&X-Amz-Expires=3600&X-Amz-Signature=674dba18c80f304de85434be87628d375af7cbd50899b10d607dcde88dd154da&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_429836583_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 3
+  },
+  {
+   "say": "The result is chemically identical to a mined diamond.",
+   "text": "chemically|identical.",
+   "media": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/06/85/08/66/H1080_F_685086650_KNUtU6kwAZ9DFxlYM6a8z7UHbsUmyKzB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060532Z&X-Amz-Expires=3600&X-Amz-Signature=e3b76dec2c0937015edfe6699b66c297b4051db4c3deb186d7c85943d3dffaa3&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_685086650_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 2
+  },
+  {
+   "say": "Even experts need special machines to tell them apart.",
+   "text": "experts can't|tell.",
+   "media": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/06/85/08/66/H1080_F_685086650_KNUtU6kwAZ9DFxlYM6a8z7UHbsUmyKzB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060532Z&X-Amz-Expires=3600&X-Amz-Signature=e3b76dec2c0937015edfe6699b66c297b4051db4c3deb186d7c85943d3dffaa3&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_685086650_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 9
+  },
+  {
+   "say": "And it costs a fraction of the price.",
+   "text": "a fraction of|the price.",
+   "media": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/03/85/60/14/F_385601490_3zmDHYQJV6RUhPjKb2CpVy72gBh8SagM.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261129%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T060534Z&X-Amz-Expires=3600&X-Amz-Signature=b2556d360a7e42c17c8104264bf2fa745035559600b7f9585063ed9af8a3e84e&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_385601490_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "ss": 12
+  },
+  {
+   "say": "That is why the industry is changing forever.",
+   "text": "changing|forever.",
+   "media": "card:#0E1A3A",
+   "ss": 0
+  },
+  {
+   "say": "Follow Sterling for stories that move money.",
+   "text": "follow|sterling.",
+   "media": "card:#E8E1D6",
+   "ss": 0,
+   "card_fg": "#1B2A6B"
+  }
+ ]
+}
