@@ -6,9 +6,9 @@ Load with:  exec(requests.get('https://raw.githubusercontent.com/jashvaghani26/s
 `slot_override` (a full slot dict) can replace the plan's slot for breaking news.
 """
 import json, time, base64, os, requests, datetime, io, contextlib
-_rct = run_composio_tool
+if '_RCT0' not in globals(): _RCT0 = run_composio_tool
 def run_composio_tool(slug, args):  # silence schema dumps to save tokens
-    with contextlib.redirect_stdout(io.StringIO()): return _rct(slug, args)
+    with contextlib.redirect_stdout(io.StringIO()): return _RCT0(slug, args)
 OWNER, REPO = 'jashvaghani26', 'sterling-reels'
 RAW = f'https://raw.githubusercontent.com/{OWNER}/{REPO}/main/'
 
