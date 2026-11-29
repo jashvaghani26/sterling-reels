@@ -1,7 +1,7 @@
 name: render-reels
 on:
   push:
-    paths: ['specs/*.json']
+    paths: ['specs/*.json', '.github/workflows/render.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,6 +16,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Render any spec without a matching reel
         run: |
+          mkdir -p reels
           for f in specs/*.json; do
             id=$(basename "$f" .json)
             [ -f "reels/$id.mp4" ] && continue
