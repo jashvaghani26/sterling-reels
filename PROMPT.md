@@ -29,7 +29,9 @@ If the plan file or your slot is missing, do the full steps below yourself.
 3. Choose one story and go deep: what happened, the key numbers, WHY it happened, who wins and loses, and what it means for India or for readers' money.
    Collect 4–6 checked facts (numbers, dates, names of companies and institutions) from 2–3 reputable sources.
 
-## 2. Write the script (news-channel depth, 25–40 s, 11–16 lines)
+## 2. Write the script
+**Use the CINEMATIC DOCUMENTARY format defined in PLAN.md (`"engine":"doc"`, 6–8 lines, under 30 s). The type list below is legacy; ignore it.**
+ (news-channel depth, 25–40 s, 11–16 lines)
 Write it the way an anchor explains a story: news hook, then context, then the numbers, then why it matters, then what's next. No vague lines: every line adds a fact or an insight.
 Mix the styles: `cap` lines (footage with a small lead-in and a BIG word, as `text:"small words|BIG"`) carry most of the facts. Use `word`, `title`, `chip`, `stat` and `echo` for rhythm. Use at least 2 numbers (`stat` or `chip`).
 - **Hook (line 1, `title` or `cap`)**: a curiosity gap in 8 words or fewer, e.g. "Money keeps changing its shape."
