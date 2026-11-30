@@ -21,18 +21,22 @@ CSS = """*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;heigh
 .scene video,.scene img.bgm{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dim{position:absolute;inset:0;background:rgba(0,0,0,.35)}
 .ctr{position:absolute;left:70px;right:70px;top:50%;transform:translateY(-50%);text-align:center}
-.title{font-weight:500;font-size:64px;line-height:1.22;letter-spacing:-.02em}
+.title{font-weight:600;font-size:92px;line-height:1.12;letter-spacing:-.035em}
+.glow{position:absolute;left:50%;top:50%;width:1300px;height:1300px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(139,61,255,.34),rgba(139,61,255,0) 62%)}
+.kin{font-weight:800;letter-spacing:-.05em;line-height:.98;position:absolute;left:60px;right:60px;top:50%;transform:translateY(-50%);text-align:center;opacity:0}
+.pills{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:44px}
 .title span{display:inline-block;opacity:0;margin:0 .14em}
 .giant{font-weight:800;letter-spacing:-.05em;line-height:.95;text-shadow:0 10px 60px rgba(0,0,0,.5)}
 .sub{margin-top:28px;font-weight:500;font-size:44px;color:rgba(255,255,255,.85)}
-.bub{display:inline-block;max-width:860px;padding:44px 56px;border-radius:56px;text-align:left;font-weight:500;font-size:58px;line-height:1.25;
+.bub{display:inline-block;max-width:940px;padding:52px 64px;border-radius:64px;text-align:left;font-weight:600;font-size:70px;line-height:1.2;
  background:linear-gradient(135deg,#8B3DFF,#5B21D6);border:3px solid rgba(255,255,255,.28);box-shadow:0 0 120px rgba(139,61,255,.55)}
-.pill{display:inline-flex;gap:18px;align-items:center;margin-top:40px;padding:26px 40px;border-radius:60px;background:#1d1d24;border:2px solid #34343f;font-weight:600;font-size:40px;color:#e9e9f2}
+.pill{display:inline-flex;gap:18px;align-items:center;padding:26px 40px;border-radius:60px;background:#1d1d24;border:2px solid #34343f;font-weight:600;font-size:40px;color:#e9e9f2}
 .ring{position:absolute;left:50%;top:50%;border:2px solid rgba(160,110,255,.45);border-radius:50%;transform:translate(-50%,-50%)}
 .num{font-weight:800;font-size:220px;letter-spacing:-.05em;background:linear-gradient(180deg,#fff,#C9B3FF);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 40px rgba(139,61,255,.6))}
 .grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,1fr);gap:14px;padding:14px}
 .grid div{background-size:cover;background-position:center;filter:grayscale(1) contrast(1.15) brightness(.55);border-radius:18px}
-.grid .hot{filter:none;box-shadow:0 0 90px 10px rgba(255,214,120,.65)}
+.grid .hot{filter:none;box-shadow:0 0 140px 30px rgba(255,214,120,.75)}
+.gold{text-shadow:0 0 60px rgba(255,214,120,.9),0 0 18px rgba(255,214,120,.8)!important}
 .tag{position:absolute;bottom:110px;left:0;right:0;text-align:center;font:600 28px 'Inter';letter-spacing:.22em;color:rgba(255,255,255,.55)}"""
 
 def sfx(T, L, cuts, out):
@@ -47,6 +51,9 @@ def sfx(T, L, cuts, out):
             x = tt(.35); add(c - .16, np.convolve(rng.standard_normal(len(x)), np.ones(10) / 10, 'same') * np.exp(-((x - .16) / .08) ** 2) * .28)
         if t == 'word':  # low thump under the giant word
             x = tt(.5); add(c + .02, np.sin(2 * np.pi * 70 * np.exp(-x * 4) * x * 3) * np.exp(-x * 9) * .5)
+        if t == 'kinetic':
+            ph = max(1, len([p for p in l.get('text', '').split('/') if p.strip()]))
+            for j in range(ph): x = tt(.4); add(c + j * l['dur'] / ph, np.sin(2 * np.pi * 80 * np.exp(-x * 5) * x * 3) * np.exp(-x * 10) * .45)
         if t == 'chip':  # bubble pop + notification ding
             x = tt(.12); add(c + .05, np.sin(2 * np.pi * 900 * x * (1 - x * 3)) * np.exp(-x * 40) * .35)
             x = tt(.6); add(c + .5, (np.sin(2 * np.pi * 1319 * x) + .6 * np.sin(2 * np.pi * 1760 * x)) * np.exp(-x * 7) * .16)
@@ -59,6 +66,9 @@ def sfx(T, L, cuts, out):
             x = tt(1.0); add(c - 1.0, rng.standard_normal(len(x)) * (x / 1.0) ** 2 * .12)
     with wave.open(out, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(sig, -1, 1) * 32767).astype(np.int16).tobytes())
+
+def fit(text, mx, width=940, k=.58):
+    return int(max(70, min(mx, width / max(1, len(text)) / k)))
 
 def build(spec, out_mp4, wd=None):
     wd = wd or tempfile.mkdtemp(); os.makedirs(f'{wd}/a', exist_ok=True); L = spec['lines']; vf = []
@@ -89,10 +99,19 @@ def build(spec, out_mp4, wd=None):
             sh(f'ffmpeg -y -ss 0.4 -i "{wd}/a/c{i}.mp4" -frames:v 1 -vf scale=360:640 "{wd}/a/f{i}.jpg"')
         if t == 'title':
             words = ''.join(f'<span class="w{i}">{e(w)}</span>' for w in l['text'].split())
-            inner = f'<div class="ctr title">{words}</div>'
-            A.append(f'tl.set(".w{i}",{{y:18}},0);tl.to(".w{i}",{{opacity:1,y:0,duration:.35,stagger:.07,ease:"power2.out"}},{st + .05});tl.fromTo("#sc{i} .title",{{scale:1}},{{scale:1.06,duration:{d},ease:"none"}},{st});')
+            inner = f'<div class="glow" id="gl{i}"></div><div class="ctr title">{words}</div>'
+            A.append(f'tl.set(".w{i}",{{y:30,scale:.7,filter:"blur(8px)"}},0);tl.to(".w{i}",{{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:.32,stagger:.09,ease:"back.out(1.7)"}},{st + .05});'
+                     f'tl.fromTo("#sc{i} .title",{{scale:1}},{{scale:1.07,duration:{d},ease:"none"}},{st});tl.fromTo("#gl{i}",{{scale:.6,opacity:0}},{{scale:1.1,opacity:1,duration:{d},ease:"sine.out"}},{st});')
+        elif t == 'kinetic':  # mikedesign-style: big phrases replace each other on the beat
+            ph = [p.strip() for p in l['text'].split('/') if p.strip()]; seg = d / max(1, len(ph))
+            inner = '<div class="glow" id="gl%d"></div>' % i + ''.join(f'<div class="kin" id="k{i}_{j}" style="font-size:{fit(p, 230)}px">{e(p)}</div>' for j, p in enumerate(ph))
+            for j in range(len(ph)):
+                a0 = st + j * seg
+                A.append(f'tl.fromTo("#k{i}_{j}",{{opacity:0,scale:1.25,filter:"blur(12px)"}},{{opacity:1,scale:1,filter:"blur(0px)",duration:.22,ease:"power4.out"}},{a0:.3f});')
+                if j < len(ph) - 1: A.append(f'tl.to("#k{i}_{j}",{{opacity:0,scale:.85,duration:.15}},{a0 + seg - .15:.3f});')
+            A.append(f'tl.fromTo("#gl{i}",{{opacity:.4}},{{opacity:1,scale:1.2,duration:{d}}},{st});')
         elif t == 'word':
-            fs = 230 if len(l['text']) <= 6 else 180 if len(l['text']) <= 9 else 140 if len(l['text']) <= 13 else 110
+            fs = fit(l['text'], 330)
             inner = (f'<video id="vv{i}" src="a/c{i}.mp4" muted playsinline data-start="{st}" data-duration="{d}"></video><div class="dim"></div>'
                      f'<div class="ctr"><div class="giant" id="g{i}" style="font-size:{fs}px">{e(l["text"])}</div>'
                      + (f'<div class="sub" id="u{i}">{e(l["sub"])}</div>' if l.get('sub') else '') + '</div>')
@@ -101,7 +120,7 @@ def build(spec, out_mp4, wd=None):
             A.append(f'tl.fromTo("#vv{i}",{{scale:1.02}},{{scale:1.14,duration:{d},ease:"none"}},{st});tl.to("#g{i}",{{y:-30,letterSpacing:"-0.03em",duration:{d},ease:"none"}},{st + .35});')
         elif t == 'cap':
             sm, bg = (l['text'].split('|') + [''])[:2]
-            fs = 150 if len(bg) <= 8 else 118 if len(bg) <= 12 else 92
+            fs = fit(bg, 250)
             inner = (f'<video id="vv{i}" src="a/c{i}.mp4" muted playsinline data-start="{st}" data-duration="{d}"></video><div class="dim"></div>'
                      f'<div class="ctr">' + (f'<div class="sub" id="u{i}" style="margin:0 0 6px;font-size:58px;color:#fff">{e(sm)}</div>' if sm else '') +
                      f'<div class="giant" id="g{i}" style="font-size:{fs}px;font-weight:800">{e(bg)}</div></div>')
@@ -110,9 +129,9 @@ def build(spec, out_mp4, wd=None):
                      f'tl.fromTo("#vv{i}",{{scale:1.12,x:-20}},{{scale:1.02,x:20,duration:{d},ease:"none"}},{st});')
         elif t == 'chip':
             inner = (f'<div class="ctr"><div class="bub" id="bb{i}">{e(l["text"])}</div><br>'
-                     + (f'<div class="pill" id="pl{i}">{e(l["sub"])}</div>' if l.get('sub') else '') + '</div>')
+                     + '<div class="pills">' + ''.join(f'<div class="pill p{i}">{e(p)}</div>' for p in (l.get('pills') or ([l['sub']] if l.get('sub') else []))) + '</div></div>')
+            A.append(f'tl.fromTo(".p{i}",{{opacity:0,x:260}},{{opacity:1,x:0,duration:.4,stagger:.12,ease:"power3.out"}},{st + .45});')
             A.append(f'tl.fromTo("#bb{i}",{{opacity:0,y:120,scale:.85}},{{opacity:1,y:0,scale:1,duration:.5,ease:"back.out(1.6)"}},{st});')
-            if l.get('sub'): A.append(f'tl.fromTo("#pl{i}",{{opacity:0,x:-220}},{{opacity:1,x:0,duration:.45,ease:"power3.out"}},{st + .45});')
             A.append(f'tl.to("#bb{i}",{{y:-18,duration:{max(.5, d - .5)},ease:"sine.inOut"}},{st + .5});')
         elif t == 'stat':
             rings = ''.join(f'<div class="ring r{i}" style="width:{s}px;height:{s}px"></div>' for s in (520, 760, 1000, 1240))
@@ -122,9 +141,10 @@ def build(spec, out_mp4, wd=None):
                      f'tl.fromTo(".r{i}",{{scale:.6,opacity:0}},{{scale:1,opacity:1,duration:.9,stagger:.1,ease:"power2.out"}},{st});')
         elif t == 'echo':
             tiles = ''.join(f'<div class="{"hot" if j == 7 else ""} t{i}" style="background-image:url(a/f{i}.jpg)"></div>' for j in range(15))
-            inner = f'<div class="grid">{tiles}</div><div class="ctr"><div class="giant" id="g{i}" style="font-size:120px">{e(l.get("text", ""))}</div></div>'
+            inner = f'<div class="grid">{tiles}</div><div class="ctr"><div class="giant gold" id="g{i}" style="font-size:{fit(l.get("text", ""), 200)}px">{e(l.get("text", ""))}</div></div>'
             A.append(f'tl.fromTo(".t{i}",{{opacity:0,scale:.8}},{{opacity:1,scale:1,duration:.4,stagger:{{each:.04,from:"center"}}}},{st});'
-                     f'tl.fromTo("#g{i}",{{opacity:0}},{{opacity:1,duration:.3}},{st + .5});')
+                     f'tl.fromTo("#g{i}",{{opacity:0,scale:1.3}},{{opacity:1,scale:1,duration:.35}},{st + .5});tl.to("#sc{i} .hot",{{scale:1.12,duration:.5,yoyo:true,repeat:{max(1, int(d / .5) - 1)}}},{st + .4});')
+        if i: A.append(f'tl.fromTo("#sc{i}",{{scale:1.1,filter:"blur(16px)"}},{{scale:1,filter:"blur(0px)",duration:.3,ease:"power3.out"}},{st});')
         S.append(f'<div class="scene clip" id="sc{i}" data-start="{st}" data-duration="{d}">{inner}</div>')
     doc = f"""<!doctype html><html lang="en" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800&display=swap" rel="stylesheet">

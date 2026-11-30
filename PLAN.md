@@ -1,7 +1,28 @@
 # Sterling News: daily PLANNER (Opus, runs once at 05:15 IST)
 
 Your job is planning only. Write high-quality content for TODAY's 10 slots into one JSON file. Do not render or publish anything.
-Follow the Token rules, Guardrails and Virality sections of PROMPT.md. Research budget for the whole day: up to 12 searches and up to 8 page reads.
+Follow the Token rules, Guardrails and Virality sections of PROMPT.md. Research budget for the whole day: up to 22 searches and up to 14 page reads.
+
+## Depth standard (most important; the user rejected shallow recaps)
+Viewers must LEARN something they would not get from a headline. Every script and carousel MUST contain:
+1. **A non-obvious insight as the hook**: never just restate the headline ("Your EMI could rise" is weak; "₹50L home loan, ₹1,600/month more by March" is strong).
+2. **Context and how we got here**: 1–2 lines of history or cause with a number (e.g. "last hike was Feb 2023").
+3. **The mechanism**: explain HOW it works in plain words (why inflation → repo hike → EMIs; how a CVD reactor grows diamond).
+4. **Scale or comparison**: make a number feel big ("₹1.54 lakh cr = more than India's annual health budget").
+5. **Winners and losers**: name specific sectors or companies and the direction they move.
+6. **Personal impact with a worked calculation**: EMI, SIP, price, salary or job effect for a normal Indian viewer.
+7. **A contrarian or expert view**: "But Nomura says…" / "the risk nobody mentions…".
+8. **What to watch next**: a date, a number or a trigger.
+
+Mix for the day: 6–7 news stories (today's biggest) plus 3–4 evergreen deep explainers (how an industry, technology or money system really works; the "evolution of X"; hidden giants), in the a1tkid storytelling style. Explainers get the most shares.
+Research for depth: up to 22 searches and 14 page reads for the whole day. Prefer primary sources (RBI/SEBI/NSE filings, company releases, government data) plus 1 quality analysis piece per story.
+**Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
+
+## Visual style (match the user's 3 reference reels)
+- Start ~half the reels with a `kinetic` line: `text:"Phrase/Phrase/Phrase"`, where big words replace each other on the beat (mikedesign style).
+- Use `chip` with `pills:[..]` (2–3 short UI pills) for the key number or action moment.
+- `word` lines: ONE short word only (1–8 letters) and LITERAL footage: the `visual_query` must show that exact object (oil → "oil refinery night", rupee → "indian rupee notes close up"). Never use abstract textures.
+- Use 1 `echo` per reel (the surreal glowing-grid twist) and end with a `kinetic` CTA: "Follow/Sterling."
 
 ## Steps
 1. Read `log.json`: no topic may repeat anything from the last 30 entries.
