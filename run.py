@@ -73,7 +73,7 @@ def reel_submit(date, key, media, slot_override=None):
                 l = {'type': 'title', 'say': l.get('say', ''), 'text': txt}
         lines.append(l)
     sid = f"{date.replace('-', '')}-{key}-{datetime.datetime.now(datetime.timezone.utc).strftime('%H%M%S')}"
-    _gh_write({f'specs/{sid}.json': json.dumps({'engine': s.get('engine', 'doc'), 'seed': s.get('seed', 7), 'lines': lines}, ensure_ascii=False)}, f'spec {sid}')
+    _gh_write({f'specs/{sid}.json': json.dumps({'engine': s.get('engine') or ('doc' if any(x.get('type') in ('shot', 'figure', 'quote') for x in s['lines']) else 'story'), 'seed': s.get('seed', 7), 'lines': lines}, ensure_ascii=False)}, f'spec {sid}')
     return sid
 
 def reel_publish(date, key, sid, slot_override=None, wait=160):
