@@ -23,7 +23,11 @@ jobs:
           for f in specs/*.json; do
             id=$(basename "$f" .json)
             [ -f "reels/$id.mp4" ] && continue
-            if grep -q '"type"' "$f"; then
+            if grep -q '"engine": "doc"' "$f"; then
+              python hf_doc.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 \
+                || { echo "doc render failed, using fallback" >> "logs/$id.txt"; python reel2.py "$f" "reels/$id.mp4" >> "logs/$id.txt" 2>&1; } \
+                || echo "FAILED $id" >> "logs/$id.txt"
+            elif grep -q '"type"' "$f"; then
               python hf_story.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 \
                 || { echo "story render failed, using fallback" >> "logs/$id.txt"; python reel2.py "$f" "reels/$id.mp4" >> "logs/$id.txt" 2>&1; } \
                 || echo "FAILED $id" >> "logs/$id.txt"

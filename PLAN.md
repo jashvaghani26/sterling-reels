@@ -18,11 +18,15 @@ Mix for the day: 6–7 news stories (today's biggest) plus 3–4 evergreen deep 
 Research for depth: up to 22 searches and 14 page reads for the whole day. Prefer primary sources (RBI/SEBI/NSE filings, company releases, government data) plus 1 quality analysis piece per story.
 **Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
 
-## Visual style (match the user's 3 reference reels)
-- Start ~half the reels with a `kinetic` line: `text:"Phrase/Phrase/Phrase"`, where big words replace each other on the beat (mikedesign style).
-- Use `chip` with `pills:[..]` (2–3 short UI pills) for the key number or action moment.
-- `word` lines: ONE short word only (1–8 letters) and LITERAL footage: the `visual_query` must show that exact object (oil → "oil refinery night", rupee → "indian rupee notes close up"). Never use abstract textures.
-- Use 1 `echo` per reel (the surreal glowing-grid twist) and end with a `kinetic` CTA: "Follow/Sterling."
+## Reel format: CINEMATIC DOCUMENTARY (user-approved; always use it, `"engine":"doc"`)
+- 6–8 lines, total UNDER 30 s. Each `say` is ≤12 words, punchy present tense ("1946. Gujarat's farmers go to war over milk.").
+- Line 1 = the hook. No intro cards. Last line = `{"type":"end","text":"Sterling.","sub":"Stories that move money","say":"Follow Sterling."}`.
+- Line types:
+  - `shot`: `text` = ONE serif title word or short phrase ending with a period ("Kaira.", "Strike.", "No. 1"), `sub` = small-caps kicker ("Gujarat · 1946"), plus `visual_query`.
+  - `figure`: `value` (+ `prefix`/`suffix`, or a plain year) + `sub`, plus `visual_query`.
+  - `quote`: an italic line, optional `visual_query`.
+- `gold`: 1–2 exact phrases from `say` to highlight in the captions (the key number or name).
+- Every footage line uses a DIFFERENT, literal, cinematic shot (`visual_query` like "indian farmer ploughing field wide"). Never reuse a clip.
 
 ## Steps
 1. Read `log.json`: no topic may repeat anything from the last 30 entries.
@@ -33,11 +37,11 @@ Research for depth: up to 22 searches and 14 page reads for the whole day. Prefe
    - POST slots: format (single or carousel), the render_v3 spec (no `photo`), a `photo_query` (concrete, visual, no people or logos), caption, hashtags (12–15), alt_text.
    - Every slot also needs `first_comment` (≤280 chars: one extra fact + a question).
    - Make every `visual_query` a precise, filmable stock shot ("aerial solar farm desert", "stock ticker screen close up") so the executor's first Adobe search hits.
-   - REEL slots: 11–16 `lines` (see PROMPT.md step 2 for the types and arc; 25–40 s). Give each footage line a `visual_query` (3–6 words describing the shot) in place of `media`. Add the caption, hashtags (12–15) and `seed`.
+   - REEL slots: follow the CINEMATIC DOCUMENTARY format above (6–8 lines, under 30 s). Give each footage line a `visual_query` (3–6 words describing the shot) in place of `media`. Add the caption, hashtags (12–15) and `seed`.
 5. Commit `plans/<YYYY-MM-DD>.json` to `jashvaghani26/sterling-reels` (branch main) with `GITHUB_COMMIT_MULTIPLE_FILES`. Reply with 1 line.
 
 ## File shape
 {"date":"YYYY-MM-DD","slots":{
  "06":{"kind":"post","topic":"..","sources":[".."],"format":"carousel","spec":{..},"photo_query":"..","caption":"..","hashtags":["#.."],"alt_text":".."},
- "08":{"kind":"reel","topic":"..","sources":[".."],"seed":3,"lines":[{"type":"cap","say":"..","text":"small|BIG","visual_query":"..","ss":2}, ...],"caption":"..","hashtags":["#.."]},
+ "08":{"kind":"reel","engine":"doc","topic":"..","sources":[".."],"seed":3,"lines":[{"type":"shot","say":"..","text":"Word.","sub":"KICKER · 1946","gold":[".."],"visual_query":"..","ss":2}, ...],"caption":"..","hashtags":["#.."]},
  ... "09" post, "12" reel, "15" post, "16" reel, "18" reel, "19" post, "23p" post, "23r" reel }}

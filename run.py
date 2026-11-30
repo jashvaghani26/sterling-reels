@@ -64,14 +64,16 @@ def reel_submit(date, key, media, slot_override=None):
     for i, l in enumerate(s['lines']):
         l = dict(l); url = media.get(i) or media.get(str(i)) or l.get('media')
         l.pop('visual_query', None); l.pop('asset', None)
-        if l.get('type') in ('word', 'cap', 'echo'):
+        if l.get('type') in ('shot', 'figure', 'quote', 'chapter', 'end'):
+            if url: l['media'] = url  # doc engine centres text on dark bg when no footage
+        elif l.get('type') in ('word', 'cap', 'echo'):
             if url: l['media'] = url
             else:  # no footage -> keep the beat as a clean title card (no broken frame)
                 txt = l.get('text', '').replace('|', ' ').strip() or l.get('say', '')
                 l = {'type': 'title', 'say': l.get('say', ''), 'text': txt}
         lines.append(l)
     sid = f"{date.replace('-', '')}-{key}-{datetime.datetime.now(datetime.timezone.utc).strftime('%H%M%S')}"
-    _gh_write({f'specs/{sid}.json': json.dumps({'seed': s.get('seed', 7), 'lines': lines}, ensure_ascii=False)}, f'spec {sid}')
+    _gh_write({f'specs/{sid}.json': json.dumps({'engine': s.get('engine', 'doc'), 'seed': s.get('seed', 7), 'lines': lines}, ensure_ascii=False)}, f'spec {sid}')
     return sid
 
 def reel_publish(date, key, sid, slot_override=None, wait=160):
