@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/runner/work/sterling-reels/sterling-reels/hf_story.py", line 164, in <module>
+    print(build(json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None))
+          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sterling-reels/sterling-reels/hf_story.py", line 139, in build
+    v = float(l['value']); pre, suf = l.get('prefix', ''), l.get('suffix', '')
+ValueError: could not convert string to float: '10,258'
+story render failed, using fallback
+('reels/20261201-08-024559.mp4', 39.81848072562358)
