@@ -1,0 +1,914 @@
+{
+ "date": "2026-12-03",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "India's Q2 FY27 GDP grows 7.9%, beating 7.4–7.6% estimates; nominal growth 12.5% hints at rising prices before RBI's 4 Dec decision",
+   "sources": [
+    "MoSPI via ANI",
+    "Forbes India",
+    "Business Today",
+    "INDmoney"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261203-06",
+    "sector": "Economy",
+    "kicker": "GDP",
+    "headline": "India's economy beat the forecasts *again*",
+    "stat": "7.9%",
+    "stat_label": "real GDP growth in July–September 2026 (Q2 FY27)",
+    "source": "MoSPI via ANI, Forbes India, Business Today, INDmoney",
+    "slides": [
+     {
+      "heading": "Better than expected",
+      "text": "Real GDP grew 7.9% in Q2 FY27, above economists' 7.4–7.6% estimates and the RBI's 7.2% projection. Q1 had grown 7.8%.",
+      "stat": "7.9%"
+     },
+     {
+      "heading": "Factories and building sites led",
+      "text": "Manufacturing grew 9.3% and construction 9.8%. Financial, real estate and professional services grew 11.8%.",
+      "stat": "+9.8%"
+     },
+     {
+      "heading": "Exports and investment surged",
+      "text": "Exports rose 15.3% and fixed investment 10.4%. Private consumption grew a slower 7.1%.",
+      "stat": "+15.3%"
+     },
+     {
+      "heading": "The weak spot: farms",
+      "text": "The primary sector grew just 1.2%, as bad weather hurt foodgrain output.",
+      "stat": "1.2%"
+     },
+     {
+      "heading": "The number to watch",
+      "text": "Nominal GDP grew 12.5%, against 8.4% a year ago. The gap implies prices rose about 4.3%, just before the RBI's 4 December policy call.",
+      "stat": "12.5%"
+     }
+    ]
+   },
+   "photo_query": "steel factory sparks production line",
+   "caption": "India's economy grew faster than almost anyone expected.\n\nReal GDP rose 7.9% in July–September, beating the 7.4–7.6% consensus and the RBI's 7.2% projection. Manufacturing grew 9.3%, construction 9.8% and exports 15.3%.\nFarms were the weak spot at 1.2%. And nominal GDP grew 12.5%, which implies prices rising about 4.3%, a signal the RBI will weigh on 4 December.\nH1 FY27 growth: 7.9%, up from 7.5% last year.\n\nFollow @sterling.insights for stories that move money.\nSources: MoSPI via ANI, Forbes India, Business Today, INDmoney",
+   "hashtags": [
+    "#gdp",
+    "#indianeconomy",
+    "#economy",
+    "#india",
+    "#business",
+    "#finance",
+    "#manufacturing",
+    "#exports",
+    "#rbi",
+    "#inflation",
+    "#investing",
+    "#stockmarketindia",
+    "#economics",
+    "#makeinindia"
+   ],
+   "alt_text": "Carousel cover showing sparks flying on a steel factory line with the headline: India's economy beat the forecasts again, and a large stat reading 7.9% real GDP growth in Q2 FY27.",
+   "first_comment": "Real GDP reached ₹81.39 lakh crore in Q2, up from ₹75.41 lakh crore a year ago. With growth this strong and prices rising, will the RBI hike on Friday?"
+  },
+  "08": {
+   "kind": "reel",
+   "topic": "Iran widens Strait of Hormuz attacks to tugboats; Brent jumps ~5% to near $96 and Sensex falls 852 points for a second day",
+   "sources": [
+    "Bloomberg via Transport Topics",
+    "MENAFN (Daily Gold Report)",
+    "IANS via The Hawk",
+    "Trade Brains",
+    "Trading Economics"
+   ],
+   "seed": 1,
+   "lines": [
+    {
+     "type": "title",
+     "say": "The oil war just reached the tugboats.",
+     "text": "Now it's tugboats."
+    },
+    {
+     "type": "word",
+     "say": "Iran has widened its attacks in the Strait of Hormuz.",
+     "text": "HORMUZ",
+     "visual_query": "oil tanker sea aerial",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Now it targets the tugboats that keep the strait open.",
+     "text": "the new target|TUGBOATS",
+     "visual_query": "tugboat pushing ship harbor",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Twenty-six service ships are banned from crossing.",
+     "text": "service ships banned|26",
+     "visual_query": "cargo ships anchored port dusk",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "Crossings are still down by two thirds or more.",
+     "text": "−65%",
+     "visual_query": "empty sea horizon single ship",
+     "ss": 2
+    },
+    {
+     "type": "stat",
+     "say": "Brent jumped almost five percent in a single day.",
+     "value": "5",
+     "prefix": "+",
+     "suffix": "%",
+     "sub": "Brent on 1 December, its biggest gain in two months"
+    },
+    {
+     "type": "cap",
+     "say": "It now trades near ninety-six dollars a barrel.",
+     "text": "Brent crude|$95.95",
+     "visual_query": "oil pump jack sunset",
+     "ss": 2
+    },
+    {
+     "type": "title",
+     "say": "Then India's market paid the price.",
+     "text": "India felt it."
+    },
+    {
+     "type": "chip",
+     "say": "The Sensex fell 852 points on Wednesday.",
+     "text": "Sensex −852 → 83,630"
+    },
+    {
+     "type": "cap",
+     "say": "IT stocks fell the most, down over two percent.",
+     "text": "Nifty IT|−2.24%",
+     "visual_query": "stock ticker screen red close up",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "Traders blamed oil, inflation and a weaker rupee.",
+     "text": "RUPEE",
+     "visual_query": "indian rupee notes counting",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Brent hit nearly 118 dollars on 30 October.",
+     "text": "October peak|$118",
+     "visual_query": "oil refinery night flare",
+     "ss": 2
+    },
+    {
+     "type": "echo",
+     "say": "Is the next spike coming?",
+     "text": "next?",
+     "visual_query": "oil tanker storm waves",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Follow Sterling for stories that move money.",
+     "text": "Follow Sterling."
+    }
+   ],
+   "caption": "The Hormuz conflict just found a new target, and your portfolio felt it.\n\nIran expanded attacks to the tugboats that keep the Strait of Hormuz open, with 26 service ships banned from crossing. Traffic is still 65–74% below normal.\nBrent jumped almost 5% on 1 December and rose to $95.95 on 2 December. It briefly neared $118 on 30 October.\nThe Sensex fell 852 points to 83,630.69 on Wednesday, its second straight fall, with IT stocks down 2.24%.\n\nFollow @sterling.insights for stories that move money.\nSources: Bloomberg, MENAFN, IANS, Trade Brains",
+   "hashtags": [
+    "#crudeoil",
+    "#oilprices",
+    "#brent",
+    "#hormuz",
+    "#sensex",
+    "#nifty",
+    "#stockmarketindia",
+    "#india",
+    "#business",
+    "#finance",
+    "#rupee",
+    "#inflation",
+    "#energy",
+    "#geopolitics"
+   ],
+   "first_comment": "US crude stocks fell 1.2 million barrels last week per the API, the first drop in four weeks. If Brent heads back to $110, who gets hurt most in India: airlines, paint makers or OMCs?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "December IPO rush: 20+ companies aim for $3 billion+ after quiet November; Encube Ethicals ₹2,830 cr opens 3 Dec, Integris, Travelstack, TMC Transformers on 4 Dec",
+   "sources": [
+    "Business Today",
+    "IndiaIPO daily reporter",
+    "Nation Press"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261203-09",
+    "sector": "Markets",
+    "kicker": "IPOs",
+    "headline": "December's IPO *rush* is here",
+    "stat": "20+",
+    "stat_label": "companies preparing IPOs this month, targeting at least $3 billion",
+    "source": "Business Today, IndiaIPO, Nation Press",
+    "slides": [
+     {
+      "heading": "After a quiet November",
+      "text": "Only four IPOs closed in November. Now more than 20 companies are lining up, aiming to raise at least $3 billion.",
+      "stat": "4 → 20+"
+     },
+     {
+      "heading": "The biggest this week",
+      "text": "Encube Ethicals' ₹2,830-crore IPO opens 3 December at ₹625–657 a share. It is entirely an offer for sale by existing owners.",
+      "stat": "₹2,830 cr"
+     },
+     {
+      "heading": "Opening on 4 December",
+      "text": "Integris Medtech (₹1,113 cr, ₹450–473), Travelstack Tech (₹638.86 cr) and TMC Transformers (₹550 cr, all fresh issue).",
+      "stat": "₹1,113 cr"
+     },
+     {
+      "heading": "Big names in the pipeline",
+      "text": "Carlsberg India, Avaada Electro, Sembcorp Green Infra, Oravel Stays, Cult.fit and Atomberg are among those preparing to list.",
+      "stat": "$3 bn+"
+     },
+     {
+      "heading": "The record to beat",
+      "text": "December 2024 holds the record: 37 companies raised ₹19,080 crore. 2026 raised ₹1.63 lakh crore through October, up 25%.",
+      "stat": "₹1.63 L cr"
+     }
+    ]
+   },
+   "photo_query": "financial district skyscrapers night lights",
+   "caption": "India's IPO market is waking up for the year-end.\n\nAfter only four IPOs closed in November, 20+ companies are preparing December issues targeting at least $3 billion.\nEncube Ethicals' ₹2,830-crore offer opens today, 3 December, at ₹625–657, fully an offer for sale. Integris Medtech, Travelstack Tech and TMC Transformers open tomorrow.\n2026 has raised ₹1.63 lakh crore through October, up 25% year on year.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Today, IndiaIPO, Nation Press",
+   "hashtags": [
+    "#ipo",
+    "#ipoalert",
+    "#upcomingipo",
+    "#stockmarketindia",
+    "#nse",
+    "#bse",
+    "#investing",
+    "#india",
+    "#business",
+    "#finance",
+    "#primarymarket",
+    "#stocks",
+    "#wealth",
+    "#markets"
+   ],
+   "alt_text": "Carousel cover showing a city financial district at night with the headline: December's IPO rush is here, and a stat reading 20+ companies preparing IPOs this month.",
+   "first_comment": "Integris Medtech's upper band values it at about ₹5,724 crore. Do you apply to IPOs that are 100% offer for sale, where no new money reaches the company?"
+  },
+  "12": {
+   "kind": "reel",
+   "topic": "Tata Sons board approves listing to meet RBI upper-layer NBFC rule via chairman's casting vote over Tata Trusts' opposition; Tata group stocks jump up to 10%",
+   "sources": [
+    "Business Standard",
+    "ICICI Securities (via Business Standard)"
+   ],
+   "seed": 3,
+   "lines": [
+    {
+     "type": "title",
+     "say": "India's biggest IPO may be coming.",
+     "text": "The biggest IPO yet?"
+    },
+    {
+     "type": "word",
+     "say": "Tata Sons' board has voted to list the company.",
+     "text": "LISTING",
+     "visual_query": "mumbai skyline glass towers dusk",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "The board met for six hours on Monday.",
+     "text": "board meeting|6 HOURS",
+     "visual_query": "empty boardroom table chairs",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "The trigger: an RBI rule for large finance companies.",
+     "text": "RBI upper-layer NBFC|RULE",
+     "visual_query": "bank building columns exterior",
+     "ss": 2
+    },
+    {
+     "type": "word",
+     "say": "But the vote was not unanimous.",
+     "text": "SPLIT",
+     "visual_query": "chess pieces board close up",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "The chairman's casting vote carried it.",
+     "text": "decided by|CASTING VOTE",
+     "visual_query": "gavel wooden desk close up",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Tata Trusts, which own 66 percent, opposed it.",
+     "text": "Tata Trusts own|66%",
+     "visual_query": "documents signing desk close up",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Then the market cast its own vote.",
+     "text": "Then markets reacted."
+    },
+    {
+     "type": "stat",
+     "say": "Tata Investment shares jumped ten percent.",
+     "value": "10",
+     "prefix": "+",
+     "suffix": "%",
+     "sub": "Tata Investment Corp, to ₹652.70 intraday on 1 December"
+    },
+    {
+     "type": "chip",
+     "say": "Tata Chemicals rose nine percent.",
+     "text": "Tata Chemicals +9% → ₹735"
+    },
+    {
+     "type": "cap",
+     "say": "Shapoorji group stocks rose up to 13 percent.",
+     "text": "Afcons Infrastructure|+13%",
+     "visual_query": "construction cranes skyline sunset",
+     "ss": 2
+    },
+    {
+     "type": "word",
+     "say": "The board backed the SP group's stake sale in principle.",
+     "text": "EXIT",
+     "visual_query": "office door opening light",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Everything still hinges on the Bombay High Court.",
+     "text": "final word|HIGH COURT",
+     "visual_query": "courthouse columns stone steps",
+     "ss": 2
+    },
+    {
+     "type": "echo",
+     "say": "Public at last?",
+     "text": "public?",
+     "visual_query": "stock market screens city night",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Follow Sterling for stories that move money.",
+     "text": "Follow Sterling."
+    }
+   ],
+   "caption": "Tata Sons just moved a step closer to what could be India's largest IPO.\n\nAfter a six-hour meeting on 30 November, the board approved listing the holding company to comply with the RBI's upper-layer NBFC rules. The resolution passed on chairman N Chandrasekaran's casting vote, despite opposition from Noel Tata, chairman of Tata Trusts, which owns 66%.\nTata Investment jumped 10% and Tata Chemicals 9%; SP group's Afcons rose 13% as the board backed its stake monetisation in principle.\nAll decisions remain subject to the Bombay High Court's verdict.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard, ICICI Securities",
+   "hashtags": [
+    "#tatasons",
+    "#tatagroup",
+    "#ipo",
+    "#tata",
+    "#rbi",
+    "#nbfc",
+    "#stockmarketindia",
+    "#sensex",
+    "#india",
+    "#business",
+    "#finance",
+    "#investing",
+    "#corporategovernance",
+    "#stocks"
+   ],
+   "first_comment": "Tata Sons owns 68.51% of Tata Investment Corp and 31.90% of Tata Chemicals, which is why those two moved most. Would you buy Tata Sons if it lists?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "GIFT City retail fund investors nearly double to 16,243 in Q2 FY27; retail scheme investments hit $173 million as Indians go global",
+   "sources": [
+    "Business Standard (IFSCA quarterly bulletin)",
+    "Business Today"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261203-15",
+    "sector": "GIFT City",
+    "kicker": "GLOBAL INVESTING",
+    "headline": "Indians are going global *via GIFT City*",
+    "stat": "16,243",
+    "stat_label": "investors in GIFT City retail fund schemes at end-September, up from 8,467 in June",
+    "source": "Business Standard (IFSCA bulletin), Business Today",
+    "slides": [
+     {
+      "heading": "Investors nearly doubled",
+      "text": "Retail-scheme investors rose 92% in one quarter to 16,243. A year earlier, there were just 255.",
+      "stat": "+92%"
+     },
+     {
+      "heading": "The money doubled too",
+      "text": "Retail schemes' investments rose to $173.08 million from $87.32 million in June. Redemptions were just $0.91 million.",
+      "stat": "$173 mn"
+     },
+     {
+      "heading": "Most of it goes abroad",
+      "text": "$140.62 million is invested in foreign markets, up from $68.54 million. Investments in India rose to $32.46 million.",
+      "stat": "$140.6 mn"
+     },
+     {
+      "heading": "A much bigger pipe",
+      "text": "Global access providers added 6.68 lakh clients in the quarter, taking the total to 36.5 lakh. Their turnover hit $517.29 billion.",
+      "stat": "36.5 lakh"
+     },
+     {
+      "heading": "New rails for your money",
+      "text": "Decentro has launched an LRS payments stack from GIFT City. Under LRS, a resident can send up to $250,000 a year abroad.",
+      "stat": "$250,000"
+     }
+    ]
+   },
+   "photo_query": "modern glass skyscrapers business district dusk",
+   "caption": "Indian retail investors are discovering GIFT City.\n\nInvestors in GIFT IFSC retail fund schemes nearly doubled in Q2 FY27, from 8,467 to 16,243. A year ago there were only 255.\nRetail schemes' investments doubled to $173.08 million, and $140.62 million of it went into foreign markets.\nFund houses say smaller ticket sizes and smoother onboarding are pulling in investors who want global exposure.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard (IFSCA bulletin), Business Today",
+   "hashtags": [
+    "#giftcity",
+    "#ifsc",
+    "#globalinvesting",
+    "#mutualfunds",
+    "#usstocks",
+    "#lrs",
+    "#investing",
+    "#personalfinance",
+    "#gujarat",
+    "#india",
+    "#finance",
+    "#wealth",
+    "#diversification",
+    "#money"
+   ],
+   "alt_text": "Carousel cover showing glass skyscrapers at dusk with the headline: Indians are going global via GIFT City, and a stat reading 16,243 retail fund investors.",
+   "first_comment": "GIFT IFSC now has 246 fund management entities and 425 funds and schemes. Have you invested abroad yet, through GIFT City or LRS?"
+  },
+  "16": {
+   "kind": "reel",
+   "topic": "MTAR Technologies jumps ~20% as SpaceX plans 4.3 GW of Bloom Energy fuel cells for a $24B Texas AI supercompute site; Bloom is 55%+ of MTAR revenue",
+   "sources": [
+    "Business Standard (citing Bloomberg)",
+    "SBI Securities (via Business Standard)",
+    "The Neuron"
+   ],
+   "seed": 4,
+   "lines": [
+    {
+     "type": "title",
+     "say": "SpaceX's power deal lifted an Indian stock.",
+     "text": "SpaceX → India"
+    },
+    {
+     "type": "word",
+     "say": "SpaceX is building a giant AI computer in Texas.",
+     "text": "TEXAS",
+     "visual_query": "rocket launch pad desert",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Bloomberg says the site will cost 24 billion dollars.",
+     "text": "supercompute site|$24 BN",
+     "visual_query": "server room blue lights",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Its power will come from Bloom Energy fuel cells.",
+     "text": "power source|FUEL CELLS",
+     "visual_query": "industrial power plant pipes",
+     "ss": 2
+    },
+    {
+     "type": "stat",
+     "say": "About 4.3 gigawatts. More than four nuclear reactors.",
+     "value": "4.3",
+     "suffix": " GW",
+     "sub": "fuel-cell capacity in SpaceX's Starbase permit request, filed 13 November"
+    },
+    {
+     "type": "word",
+     "say": "The cells turn gas into power without burning it.",
+     "text": "NO FLAME",
+     "visual_query": "natural gas pipeline field",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Then the trade reached Dalal Street.",
+     "text": "India reacted."
+    },
+    {
+     "type": "cap",
+     "say": "MTAR Technologies earns over 55 percent of revenue from Bloom.",
+     "text": "revenue from Bloom|55%+",
+     "visual_query": "cnc machining metal parts",
+     "ss": 2
+    },
+    {
+     "type": "chip",
+     "say": "Its shares jumped nearly 20 percent on Tuesday.",
+     "text": "MTAR ₹6,252 → ₹7,034.50"
+    },
+    {
+     "type": "cap",
+     "say": "It was the NSE's most traded stock by value.",
+     "text": "turnover|₹774 CR",
+     "visual_query": "stock trading screens close up",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "The stock is up 192 percent this year.",
+     "text": "2026 so far|+192%",
+     "visual_query": "rising graph chart screen",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "The goal: train AI for orbiting data centres.",
+     "text": "ORBIT",
+     "visual_query": "satellite orbit earth space",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Nvidia and SpaceX plan a 72-GPU space computer launch in 2027.",
+     "text": "Kyber Galaxy|72 GPUs",
+     "visual_query": "earth from space night lights",
+     "ss": 2
+    },
+    {
+     "type": "echo",
+     "say": "Who supplies the space race?",
+     "text": "who's next?",
+     "visual_query": "rocket engine fire test",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Follow Sterling for stories that move money.",
+     "text": "Follow Sterling."
+    }
+   ],
+   "caption": "A SpaceX power deal in Texas just sent an Indian stock flying.\n\nSpaceX plans to use Bloom Energy fuel cells, about 4.3 GW, to power a $24 billion AI supercompute site at Starbase, per Bloomberg. It will train AI for SpaceX's planned Starmind orbital data centres.\nBloom is MTAR Technologies' biggest customer, at over 55% of revenue. MTAR jumped nearly 20% to ₹7,034.50 and became the NSE's most traded stock by value. It is up 192% in 2026.\nNvidia and SpaceX also unveiled Kyber Galaxy, a 72-GPU space computer, with a first launch planned for 2027.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard (citing Bloomberg), The Neuron",
+   "hashtags": [
+    "#mtar",
+    "#spacex",
+    "#bloomenergy",
+    "#fuelcells",
+    "#datacenter",
+    "#ai",
+    "#spacetech",
+    "#defencestocks",
+    "#stockmarketindia",
+    "#nse",
+    "#india",
+    "#business",
+    "#investing",
+    "#deeptech"
+   ],
+   "first_comment": "Bloom's cells make power from natural gas through an electrochemical reaction, not combustion. Which Indian suppliers could ride the AI data-centre power boom next?"
+  },
+  "18": {
+   "kind": "reel",
+   "topic": "Soket AI raises $27M seed led by the IndiaAI Mission to build Indian foundation models; Indian startup funding rebounds to $857M in November (+26.4%)",
+   "sources": [
+    "DealStreetAsia",
+    "Startup Corners",
+    "Entrackr (via TICE News, Advent PR)"
+   ],
+   "seed": 2,
+   "lines": [
+    {
+     "type": "title",
+     "say": "The government just led an AI funding round.",
+     "text": "Govt is the lead investor."
+    },
+    {
+     "type": "word",
+     "say": "Bengaluru's Soket AI raised 27 million dollars.",
+     "text": "$27M",
+     "visual_query": "bangalore city skyline evening",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "It's a seed round, led by the IndiaAI Mission.",
+     "text": "lead investor|INDIAAI MISSION",
+     "visual_query": "computer code screen dark room",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Bajaj Finance's Finserv Intelligence joined in.",
+     "text": "co-investor|FINSERV INTELLIGENCE",
+     "visual_query": "office workers laptops overhead",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "The goal: an open AI stack, built in India.",
+     "text": "OPEN",
+     "visual_query": "data center server racks aisle",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Soket is one of twelve teams picked to build foundation models.",
+     "text": "foundation model builders|12",
+     "visual_query": "neural network abstract visualization",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "And Soket is not alone.",
+     "text": "Funding is back."
+    },
+    {
+     "type": "stat",
+     "say": "Indian startups raised 857 million dollars in November.",
+     "value": "857",
+     "prefix": "$",
+     "suffix": "M",
+     "sub": "across 73 disclosed deals, November 2026 (Entrackr)"
+    },
+    {
+     "type": "chip",
+     "say": "That's up 26 percent from October.",
+     "text": "Oct → Nov: +26.4%"
+    },
+    {
+     "type": "cap",
+     "say": "AI led the rebound.",
+     "text": "leading the rebound|AI",
+     "visual_query": "robot arm factory automation",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "India wants to build AI, not just use it.",
+     "text": "BUILDER",
+     "visual_query": "circuit board soldering close up",
+     "ss": 1
+    },
+    {
+     "type": "echo",
+     "say": "Sovereign AI?",
+     "text": "sovereign?",
+     "visual_query": "indian flag waving sky",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Follow Sterling for stories that move money.",
+     "text": "Follow Sterling."
+    }
+   ],
+   "caption": "India's government just became the lead investor in an AI startup.\n\nBengaluru-based Soket AI raised a $27 million seed round led by the IndiaAI Mission under MeitY, with Bajaj Finance's Finserv Intelligence, Pennant Technologies, Finvolve and India Accelerator joining. It is one of 12 organisations picked to build foundation models in India.\nThe wider market is warming too: Indian startups raised $857 million across 73 deals in November, up 26.4% from October.\n\nFollow @sterling.insights for stories that move money.\nSources: DealStreetAsia, Startup Corners, Entrackr",
+   "hashtags": [
+    "#ai",
+    "#sovereignai",
+    "#indiaai",
+    "#startups",
+    "#startupindia",
+    "#funding",
+    "#venturecapital",
+    "#llm",
+    "#bengaluru",
+    "#tech",
+    "#india",
+    "#business",
+    "#innovation",
+    "#deeptech"
+   ],
+   "first_comment": "Soket's co-founder called the round a stepping stone towards putting India among frontier AI labs. Should the state back AI labs directly, or leave it to private VCs?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "India's solar cell and module imports fall nearly 60% QoQ in Q3 2026 after ALMM List II for cells; solar capacity reaches 175 GW",
+   "sources": [
+    "Mercom India",
+    "SolarQuarter",
+    "PV Tech (JMK Research)"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261203-19",
+    "sector": "Energy",
+    "kicker": "SOLAR",
+    "headline": "India's solar imports just *crashed* 60%",
+    "stat": "~60%",
+    "stat_label": "fall in India's solar cell and module imports in Q3 2026 vs Q2",
+    "source": "Mercom India, SolarQuarter, PV Tech",
+    "slides": [
+     {
+      "heading": "What changed",
+      "text": "On 1 June 2026, List II of the approved makers list (ALMM) for solar cells took effect. In Q3, imports fell nearly 60% quarter on quarter.",
+      "stat": "1 June"
+     },
+     {
+      "heading": "Cells took the hit",
+      "text": "Cell import value fell 59.6% and module imports 61.5%. Cells were still about 93% of what India imported.",
+      "stat": "−59.6%"
+     },
+     {
+      "heading": "Factories are filling the gap",
+      "text": "India added 7.1 GW of solar cell capacity in Q3 2026, per JMK Research. MNRE's approved cell list now tops 15 GW.",
+      "stat": "+7.1 GW"
+     },
+     {
+      "heading": "Solar is now 31% of capacity",
+      "text": "India's solar capacity has reached 175 GW, about 58% of its 303 GW renewable base.",
+      "stat": "175 GW"
+     },
+     {
+      "heading": "And it's producing",
+      "text": "In November, solar generated 22.4 billion units, about 53% of all renewable electricity.",
+      "stat": "53%"
+     }
+    ]
+   },
+   "photo_query": "solar cell production line factory",
+   "caption": "India just cut its solar import bill sharply.\n\nSolar cell and module imports fell nearly 60% quarter on quarter in Q3 2026, after ALMM List II for cells took effect on 1 June. Cell imports fell 59.6% and module imports 61.5%.\nDomestic factories are stepping in: India added 7.1 GW of cell capacity in Q3, and the approved cell list now passes 15 GW.\nSolar capacity has reached 175 GW, 31% of India's total installed power capacity.\n\nFollow @sterling.insights for stories that move money.\nSources: Mercom India, SolarQuarter, PV Tech (JMK Research)",
+   "hashtags": [
+    "#solar",
+    "#solarenergy",
+    "#renewableenergy",
+    "#cleanenergy",
+    "#almm",
+    "#makeinindia",
+    "#solarmanufacturing",
+    "#energy",
+    "#india",
+    "#business",
+    "#climate",
+    "#energytransition",
+    "#manufacturing",
+    "#netzero"
+   ],
+   "alt_text": "Carousel cover showing a solar cell factory production line with the headline: India's solar imports just crashed 60%, and a stat reading about 60% fall in Q3 2026.",
+   "first_comment": "Rajasthan has told developers to finish 6 GWh of battery storage projects by November 2027. Is India building cells fast enough to stop imports for good?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "DDA sells out all 5,651 Narela LIG flats at about ₹15 lakh after a 25% discount; DDA housing sales up ~80% in April–October",
+   "sources": [
+    "Business Standard"
+   ],
+   "format": "single",
+   "spec": {
+    "id": "20261203-23p",
+    "sector": "Real Estate",
+    "kicker": "HOUSING",
+    "headline": "Delhi's ₹15 lakh flats sold out in *hours*",
+    "stat": "5,651",
+    "stat_label": "DDA LIG flats in Narela, all booked across three phases at about ₹15 lakh each after a 25% discount",
+    "source": "Business Standard"
+   },
+   "photo_query": "apartment buildings housing complex aerial",
+   "caption": "Delhi's cheapest new flats are flying off the shelf.\n\nDDA has booked all 5,651 low-income group flats in Narela under its Awaas Nivesh Yojana 2026. The latest 1,487 went within hours on 30 November at ₹15.01 lakh each, after a flat 25% discount.\nThe first phase of 2,516 flats sold in two hours; the second, 1,648 flats, in under an hour. Each flat is about 49.9 sq m, ready to move in.\nDDA sold 9,332 flats in April–October, up nearly 80% year on year.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard",
+   "hashtags": [
+    "#realestate",
+    "#delhi",
+    "#dda",
+    "#affordablehousing",
+    "#housing",
+    "#narela",
+    "#property",
+    "#homebuyers",
+    "#delhincr",
+    "#india",
+    "#business",
+    "#finance",
+    "#realestateindia",
+    "#homeloan"
+   ],
+   "alt_text": "Single post showing an aerial view of apartment blocks with the headline: Delhi's ₹15 lakh flats sold out in hours, and a stat reading 5,651 flats booked.",
+   "first_comment": "Narela made up over 90% of DDA's flat sales in April–October, helped by a metro station planned about 2 km away. Would you buy a ₹15 lakh flat on Delhi's edge?"
+  },
+  "23r": {
+   "kind": "reel",
+   "topic": "Jensen Huang admits under oath that Nvidia chips were diverted to China; Tencent, Alibaba and ByteDance shift 2027 Nvidia budgets to domestic chips",
+   "sources": [
+    "Bloomberg",
+    "NPR",
+    "Reuters (via The Straits Times, Yahoo Finance)",
+    "The Motley Fool"
+   ],
+   "seed": 5,
+   "lines": [
+    {
+     "type": "title",
+     "say": "Nvidia's CEO admitted what he long denied.",
+     "text": "The denial ended."
+    },
+    {
+     "type": "word",
+     "say": "Jensen Huang faced lawmakers for nearly twelve hours.",
+     "text": "12 HOURS",
+     "visual_query": "capitol building dome dusk",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Under oath, he did not deny chip smuggling.",
+     "text": "under oath|SMUGGLING",
+     "visual_query": "shipping containers port night",
+     "ss": 1
+    },
+    {
+     "type": "cap",
+     "say": "Nvidia's AI chips were diverted into China.",
+     "text": "destination|CHINA",
+     "visual_query": "computer chip circuit close up",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "He called it a complex problem.",
+     "text": "COMPLEX",
+     "visual_query": "hedge maze aerial",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "He said Nvidia never knowingly sold to diverters.",
+     "text": "Nvidia's line|NOT KNOWINGLY",
+     "visual_query": "graphics card close up dark",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Then an expert raised the stakes.",
+     "text": "The stakes rise."
+    },
+    {
+     "type": "cap",
+     "say": "Analyst Gregory Allen says billions in chips reached China.",
+     "text": "chips in China|BILLIONS",
+     "visual_query": "data center servers rows",
+     "ss": 1
+    },
+    {
+     "type": "word",
+     "say": "Some reached military AI research groups.",
+     "text": "MILITARY",
+     "visual_query": "radar dish night sky",
+     "ss": 2
+    },
+    {
+     "type": "cap",
+     "say": "Now Tencent, Alibaba and ByteDance are moving 2027 budgets to local chips.",
+     "text": "2027 budgets|DOMESTIC CHIPS",
+     "visual_query": "semiconductor wafer cleanroom",
+     "ss": 2
+    },
+    {
+     "type": "stat",
+     "say": "Nvidia's stock is down sixteen percent this year.",
+     "value": "16",
+     "prefix": "−",
+     "suffix": "%",
+     "sub": "Nvidia shares in 2026 so far"
+    },
+    {
+     "type": "echo",
+     "say": "Who controls the chips?",
+     "text": "control?",
+     "visual_query": "microchip macro dark light",
+     "ss": 1
+    },
+    {
+     "type": "title",
+     "say": "Follow Sterling for stories that move money.",
+     "text": "Follow Sterling."
+    }
+   ],
+   "caption": "Nvidia's CEO just reversed years of denials.\n\nIn a nearly 12-hour closed-door session, Jensen Huang acknowledged under oath that Nvidia's AI chips were diverted into China, calling smuggling a complex problem. He maintained Nvidia never knowingly sold to customers who would divert them.\nFormer Pentagon AI official Gregory Allen says billions of dollars of Nvidia chips have reached China, including military AI research groups.\nMeanwhile, Reuters reports Tencent, Alibaba and ByteDance are shifting 2027 Nvidia budgets to domestic chips. Nvidia stock is down 16% in 2026.\n\nFollow @sterling.insights for stories that move money.\nSources: Bloomberg, NPR, Reuters, The Motley Fool",
+   "hashtags": [
+    "#nvidia",
+    "#ai",
+    "#semiconductors",
+    "#chips",
+    "#china",
+    "#exportcontrols",
+    "#geopolitics",
+    "#tech",
+    "#gpu",
+    "#business",
+    "#finance",
+    "#investing",
+    "#aichips",
+    "#uschina"
+   ],
+   "first_comment": "China's tech giants moving budgets home could reshape Nvidia's sales mix by 2027. Can export controls actually work if chips keep slipping through?"
+  }
+ }
+}
