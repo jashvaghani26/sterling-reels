@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-06",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "FPIs pour a record ₹1.56 lakh crore (~$16B) into Indian equities in November; banks and financials take over half, FY27 FPI flows turn positive",
+   "sources": [
+    "The Economic Times",
+    "News On AIR (NSDL data)",
+    "The Hindu"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261206-06",
+    "sector": "Markets",
+    "kicker": "FOREIGN MONEY",
+    "headline": "Foreign money just *came back* to India",
+    "stat": "₹1.56L cr",
+    "stat_label": "record net FPI inflow into Indian equities in November 2026, about $16 billion (NSDL data)",
+    "source": "The Economic Times, News On AIR, The Hindu",
+    "slides": [
+     {
+      "heading": "A record month",
+      "text": "FPIs put a net ₹1.56 lakh crore, about $16 billion, into Indian stocks in November. No month has seen more.",
+      "stat": "$16B"
+     },
+     {
+      "heading": "Banks took the biggest bite",
+      "text": "Banking and financials drew more than half. FPIs bought ₹43,000 crore+ in the Diwali fortnight and ₹40,216 crore more in late November.",
+      "stat": "₹40,216 cr"
+     },
+     {
+      "heading": "The year flips positive",
+      "text": "After months of selling, net FPI flows for FY27 have turned positive at ₹2,707 crore, the first time this financial year.",
+      "stat": "+₹2,707 cr"
+     },
+     {
+      "heading": "Not every sector won",
+      "text": "Metals and mining saw ₹4,446 crore of FPI selling in late November. Capital goods were sold in both halves of the month.",
+      "stat": "-₹4,446 cr"
+     },
+     {
+      "heading": "Why it matters",
+      "text": "Analysts cite a fading global AI trade and strong Indian earnings. Bank Nifty hit lifetime highs and Nifty crossed 26,000 after 10 months.",
+      "stat": "26,000"
+     }
+    ]
+   },
+   "photo_query": "stock market candlestick chart screen close up",
+   "caption": "Foreign investors just had their biggest India month ever.\n\nFPIs put a net ₹1.56 lakh crore (about $16 billion) into Indian stocks in November, per NSDL data.\nBanks and financials took more than half, helping Bank Nifty to lifetime highs and Nifty back above 26,000.\nFY27 FPI flows are now positive (₹2,707 crore) for the first time this year. Metals and capital goods were still sold.\nWhy: the global AI trade is cooling and Indian earnings look strong.\n\nFollow @sterling.insights for stories that move money.\nSources: The Economic Times, News On AIR, The Hindu",
+   "hashtags": [
+    "#fpi",
+    "#fii",
+    "#foreigninvestors",
+    "#sensex",
+    "#nifty",
+    "#banknifty",
+    "#stockmarketindia",
+    "#investing",
+    "#nsdl",
+    "#indianeconomy",
+    "#markets",
+    "#business",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover showing a close-up stock chart with the headline: Foreign money just came back to India, and a large stat reading ₹1.56 lakh crore record November FPI inflow.",
+   "first_comment": "Banking and financial stocks are nearly 40% of the Nifty, so this money moved the whole index. Do you think foreign investors stay this time, or leave again in 2027?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "Coal India and SECI weigh a joint bid for Actis-backed BluPine Energy (2 GW solar + 200 MW wind), a deal pegged at about $1.8 billion",
+   "sources": [
+    "Bloomberg",
+    "Indian Masterminds",
+    "Mint"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261206-09",
+    "sector": "Energy",
+    "kicker": "COAL GOES GREEN",
+    "headline": "The world's biggest coal miner wants a *solar company*",
+    "stat": "$1.8B",
+    "stat_label": "estimated value of BluPine Energy, which Coal India and SECI are weighing a joint bid for (Mint estimate)",
+    "source": "Bloomberg, Indian Masterminds, Mint",
+    "slides": [
+     {
+      "heading": "Two state giants, one bid",
+      "text": "Coal India and Solar Energy Corporation of India are considering a joint venture to bid for BluPine Energy, Bloomberg reported.",
+      "stat": "JV"
+     },
+     {
+      "heading": "What they would get",
+      "text": "BluPine runs about 2 GW of operating solar and 200 MW of wind, with around 4 GW more under development.",
+      "stat": "2.2 GW"
+     },
+     {
+      "heading": "Coal India's green gap",
+      "text": "Coal India runs only about 600 MW of solar today but targets 9.5 GW of renewables by March 2030. Buying is faster than building.",
+      "stat": "9.5 GW"
+     },
+     {
+      "heading": "Early days",
+      "text": "SBI Capital Markets is studying BluPine's assets. Talks are preliminary and no decision has been taken.",
+      "stat": "SBI Caps"
+     },
+     {
+      "heading": "Actis's playbook",
+      "text": "BluPine is Actis's third India green platform. It sold Ostro to ReNew and Sprng to Shell, and has launched a fourth, Leo Energies.",
+      "stat": "3rd exit?"
+     }
+    ]
+   },
+   "photo_query": "aerial solar farm rows of panels",
+   "caption": "The world's largest coal miner is shopping for a solar company.\n\nCoal India and SECI are weighing a joint bid for Actis-backed BluPine Energy, a deal Mint pegs at about $1.8 billion.\nBluPine has about 2 GW of operating solar, 200 MW of wind and around 4 GW in development.\nCoal India runs only ~600 MW of solar but targets 9.5 GW of renewables by March 2030. SBI Caps is evaluating the assets; talks are early.\n\nFollow @sterling.insights for stories that move money.\nSources: Bloomberg, Indian Masterminds, Mint",
+   "hashtags": [
+    "#coalindia",
+    "#seci",
+    "#renewableenergy",
+    "#solarenergy",
+    "#cleanenergy",
+    "#energytransition",
+    "#mergers",
+    "#psu",
+    "#greenenergy",
+    "#windenergy",
+    "#indianeconomy",
+    "#business",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with an aerial view of rows of solar panels and the headline: The world's biggest coal miner wants a solar company, with a large stat reading $1.8B.",
+   "first_comment": "BluPine also has about 4 GW of projects in development, almost half of Coal India's 2030 green target. Should coal PSUs buy green assets or build their own?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "Indian laser-fusion startup Anubal Fusion raises ₹25 crore co-led by Rainmatter and Speciale Invest; funds TIFR Hyderabad R&D and a stake in UK laser maker DiPOLE",
+   "sources": [
+    "CIOL"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261206-15",
+    "sector": "Deep Tech",
+    "kicker": "FUSION",
+    "headline": "An Indian startup is chasing *star power* with lasers",
+    "stat": "₹25 cr",
+    "stat_label": "raised by Anubal Fusion in a round co-led by Rainmatter and Speciale Invest, announced 3 December",
+    "source": "CIOL",
+    "slides": [
+     {
+      "heading": "The round",
+      "text": "Anubal Fusion raised ₹25 crore, co-led by Rainmatter and Speciale Invest. It is the startup's second institutional round after a 2024 pre-seed.",
+      "stat": "₹25 cr"
+     },
+     {
+      "heading": "Fusion with lasers",
+      "text": "Founded in 2024 by Dr Pravin Kini and Mukul Jain, it is building laser-driven inertial confinement fusion: powerful lasers squeeze fuel until atoms fuse.",
+      "stat": "2024"
+     },
+     {
+      "heading": "Where the money goes",
+      "text": "An R&D contract with TIFR Hyderabad and a strategic stake in UK-based DiPOLE Systems, a maker of high-energy, high-repetition lasers.",
+      "stat": "TIFR"
+     },
+     {
+      "heading": "Make lasers in India",
+      "text": "The plan includes building high-energy lasers and diode chips in India, building domestic skills in a critical enabling technology.",
+      "stat": "Make in India"
+     },
+     {
+      "heading": "Revenue before fusion",
+      "text": "Fusion power is years away, so Anubal targets nearer markets: defence, additive manufacturing, chip lithography and laser peening.",
+      "stat": "Phase 1"
+     }
+    ]
+   },
+   "photo_query": "laser beam optics laboratory dark",
+   "caption": "An Indian startup is trying to bottle a star with lasers.\n\nAnubal Fusion has raised ₹25 crore, co-led by Rainmatter and Speciale Invest.\nIt is building laser-driven fusion, has an R&D contract with TIFR Hyderabad and is taking a stake in UK laser maker DiPOLE Systems.\nThe smart part: while fusion power is years away, it plans to sell high-energy lasers for defence, 3D printing and chip lithography, and make laser diode chips in India.\n\nFollow @sterling.insights for stories that move money.\nSources: CIOL",
+   "hashtags": [
+    "#fusion",
+    "#nuclearfusion",
+    "#deeptech",
+    "#lasers",
+    "#startupindia",
+    "#funding",
+    "#rainmatter",
+    "#cleanenergy",
+    "#semiconductors",
+    "#makeinindia",
+    "#futureofenergy",
+    "#startup",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with laser beams in a dark optics lab and the headline: An Indian startup is chasing star power with lasers, with a large stat reading ₹25 crore.",
+   "first_comment": "Anubal plans to sell lasers for chip lithography and defence long before fusion power arrives. Would you back a startup whose main goal is decades away?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "TSMC adds $100 billion to its US investment, taking the total to $365 billion, as Trump breaks ground on its fifth Arizona phase; 12 fabs and packaging plants planned",
+   "sources": [
+    "Reuters",
+    "Bloomberg"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261206-19",
+    "sector": "Semiconductors",
+    "kicker": "CHIPS",
+    "headline": "TSMC just bet *$365 billion* on America",
+    "stat": "$365B",
+    "stat_label": "TSMC's total planned US investment after a new $100 billion pledge on 4 December",
+    "source": "Reuters, Bloomberg",
+    "slides": [
+     {
+      "heading": "Another $100 billion",
+      "text": "CEO C.C. Wei announced the extra $100 billion at the groundbreaking of the fifth phase of TSMC's Arizona campus on 4 December.",
+      "stat": "+$100B"
+     },
+     {
+      "heading": "A city of fabs",
+      "text": "Arizona will host 12 chip fabrication and advanced packaging plants plus an R&D centre. TSMC is also evaluating Texas.",
+      "stat": "12"
+     },
+     {
+      "heading": "The jobs",
+      "text": "About 40,000 construction jobs, 18,000 direct TSMC roles and 20,000 indirect jobs, according to TSMC.",
+      "stat": "18,000"
+     },
+     {
+      "heading": "From $12B to $365B",
+      "text": "TSMC first announced a $12 billion Phoenix plant in 2020. Fab one is in mass production; fab two starts in Q3 2027.",
+      "stat": "30x"
+     },
+     {
+      "heading": "The tariff push",
+      "text": "Trump said products made in America face a zero tariff. Nvidia, TSMC's biggest customer, skipped the event amid its chip-smuggling scrutiny.",
+      "stat": "0% tariff"
+     }
+    ]
+   },
+   "photo_query": "semiconductor wafer clean room",
+   "caption": "TSMC just raised its American bet to $365 billion.\n\nThe world's largest contract chipmaker pledged another $100 billion as Trump broke ground on its fifth Arizona phase.\nThe campus will have 12 fabs and packaging plants plus an R&D centre: 40,000 construction jobs and 18,000 TSMC jobs.\nIn 2020 the plan was one $12 billion plant. Tariffs and AI chip demand changed the math, and TSMC is now eyeing Texas too.\n\nFollow @sterling.insights for stories that move money.\nSources: Reuters, Bloomberg",
+   "hashtags": [
+    "#tsmc",
+    "#semiconductors",
+    "#chips",
+    "#arizona",
+    "#chipmaking",
+    "#ai",
+    "#nvidia",
+    "#tariffs",
+    "#supplychain",
+    "#techindustry",
+    "#investing",
+    "#business",
+    "#finance",
+    "#technology"
+   ],
+   "alt_text": "Carousel cover with a silicon wafer in a clean room and the headline: TSMC just bet $365 billion on America, with a large stat reading $365B.",
+   "first_comment": "TSMC's second Arizona fab is due to start mass production in Q3 2027. Can the US really rebuild chipmaking, or will Taiwan stay the centre of it?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "AI coding startup Cognition (maker of Devin) raises over $3 billion at a $78 billion valuation, up 60%+ since September; revenue run-rate tops $1.4 billion",
+   "sources": [
+    "ET Entrepreneur"
+   ],
+   "format": "single",
+   "spec": {
+    "id": "20261206-23p",
+    "sector": "AI",
+    "kicker": "AI AGENTS",
+    "headline": "An AI that writes code is now worth *$78 billion*",
+    "stat": "$78B",
+    "stat_label": "Cognition's valuation after raising $3B+, up from $48B in September; revenue run-rate grew from ~$900M to $1.4B+",
+    "source": "ET Entrepreneur"
+   },
+   "photo_query": "code on laptop screen dark room",
+   "caption": "The company behind an AI software engineer is now worth $78 billion.\n\nCognition, maker of the coding agent Devin, raised more than $3 billion. Its valuation jumped 60%+ from $48 billion in September.\nIts revenue run-rate grew from nearly $900 million to over $1.4 billion in that time.\nThe round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Next: AI agents that work in teams and hunt for software vulnerabilities.\n\nFollow @sterling.insights for stories that move money.\nSources: ET Entrepreneur",
+   "hashtags": [
+    "#ai",
+    "#artificialintelligence",
+    "#aiagents",
+    "#cognition",
+    "#devin",
+    "#coding",
+    "#softwareengineering",
+    "#venturecapital",
+    "#funding",
+    "#startup",
+    "#tech",
+    "#business",
+    "#finance",
+    "#future"
+   ],
+   "alt_text": "Single post with lines of code on a laptop screen in a dark room and the headline: An AI that writes code is now worth $78 billion.",
+   "first_comment": "Cognition says customers include Nvidia, Goldman Sachs and Mercedes-Benz. Will AI agents create more developer jobs or fewer?"
+  }
+ }
+}
