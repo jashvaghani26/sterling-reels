@@ -1,10 +1,10 @@
 # Sterling executor (short): run the slot from today's plan
 
 1. Work out the IST date D (YYYY-MM-DD) and the slot key K by IST hour:
-   - posts: 06, 09, 15, 19
-   - reels: 08, 12, 16, 18
-   - 23: run "23p" (post) first, then "23r" (reel)
-   - a late run: the nearest slot
+   - posts: 06, 09, 15, 19, and 23 (key "23p")
+   - reel: 18 only (ONE reel per day; never publish a reel in any other slot)
+   - any other hour (e.g. 08, 12, 16): there is no slot; stop without publishing
+   - a late run (within 45 min of a slot hour): that slot
 2. In `COMPOSIO_REMOTE_WORKBENCH`, run:
    `import requests; exec(requests.get('https://raw.githubusercontent.com/jashvaghani26/sterling-reels/main/run.py').text); s=get_slot(D,K)`
    Print ONLY `s['kind'], s['topic']`, plus `[(i,l.get('visual_query')) for i,l in enumerate(s.get('lines',[])) if l.get('visual_query')]` for reels, or `s.get('photo_query')` for posts.
@@ -22,5 +22,5 @@
    - Retry once.
    - Post: then retry with `photo_url=None`.
    - Reel `RENDER_FAILED`: resubmit with fewer clips (drop the failing ones).
-   Never stop without publishing.
+   Never stop without publishing (except at an hour with no slot, see step 1).
 7. Reply with one line: K, topic, permalink.

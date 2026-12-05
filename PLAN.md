@@ -1,6 +1,6 @@
 # Sterling News: daily PLANNER (Opus, runs once at 05:15 IST)
 
-Your job is planning only. Write high-quality content for TODAY's 10 slots into one JSON file. Do not render or publish anything.
+Your job is planning only. Write high-quality content for TODAY's 6 slots into one JSON file. Slots: 5 posts ("06", "09", "15", "19", "23p") and ONE reel ("18"). There are no other slots. Do not render or publish anything.
 Follow the Token rules, Guardrails and Virality sections of PROMPT.md. Research budget for the whole day: up to 22 searches and up to 14 page reads.
 
 ## Depth standard (most important; the user rejected shallow recaps)
@@ -14,7 +14,7 @@ Viewers must LEARN something they would not get from a headline. Every script an
 7. **A contrarian or expert view**: "But Nomura says…" / "the risk nobody mentions…".
 8. **What to watch next**: a date, a number or a trigger.
 
-Mix for the day: 6–7 news stories (today's biggest) plus 3–4 evergreen deep explainers (how an industry, technology or money system really works; the "evolution of X"; hidden giants), in the a1tkid storytelling style. Explainers get the most shares.
+Mix for the day: 4 news stories (today's biggest) plus 2 evergreen deep explainers (how an industry, technology or money system really works; the "evolution of X"; hidden giants), in the a1tkid storytelling style. Explainers get the most shares.
 Research for depth: up to 22 searches and 14 page reads for the whole day. Prefer primary sources (RBI/SEBI/NSE filings, company releases, government data) plus 1 quality analysis piece per story.
 **Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
 
@@ -31,7 +31,7 @@ Research for depth: up to 22 searches and 14 page reads for the whole day. Prefe
 ## Steps
 1. Read `log.json`: no topic may repeat anything from the last 30 entries.
 2. Research the last 24–48 h of news, India first then global: business, markets, finance, energy, tech/AI, startups, deep tech (CVD diamonds, perovskite, fusion, semiconductors), policy, GIFT City, real estate.
-   Pick 10 DIFFERENT stories, the strongest ones (breaking first). Spread the sectors across the day.
+   Pick 6 DIFFERENT stories (use the strongest, most visual one for the 18:00 reel), the strongest ones (breaking first). Spread the sectors across the day.
 3. For each story, collect 4–6 checked facts with source names, plus the angle: what happened, why, who wins or loses, and what it means for India or for readers' money.
 4. Write every slot completely, so the executor only has to find visuals, render and publish:
    - POST slots: format (single or carousel), the render_v3 spec (no `photo`), a `photo_query` (concrete, visual, no people or logos), caption, hashtags (12–15), alt_text.
@@ -43,5 +43,7 @@ Research for depth: up to 22 searches and 14 page reads for the whole day. Prefe
 ## File shape
 {"date":"YYYY-MM-DD","slots":{
  "06":{"kind":"post","topic":"..","sources":[".."],"format":"carousel","spec":{..},"photo_query":"..","caption":"..","hashtags":["#.."],"alt_text":".."},
- "08":{"kind":"reel","engine":"doc","topic":"..","sources":[".."],"seed":3,"lines":[{"type":"shot","say":"..","text":"Word.","sub":"KICKER · 1946","gold":[".."],"visual_query":"..","ss":2}, ...],"caption":"..","hashtags":["#.."]},
- ... "09" post, "12" reel, "15" post, "16" reel, "18" reel, "19" post, "23p" post, "23r" reel }}
+ "09" post, "15" post,
+ "18":{"kind":"reel","engine":"doc","topic":"..","sources":[".."],"seed":3,"lines":[{"type":"shot","say":"..","text":"Word.","sub":"KICKER · 1946","gold":[".."],"visual_query":"..","ss":2}, ...],"caption":"..","hashtags":["#.."]},
+ "19" post, "23p" post }}
+Exactly 6 slots: posts 06, 09, 15, 19, 23p and ONE reel at 18. Do not create 08, 12, 16 or 23r.
