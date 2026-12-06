@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-07",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "SEBI's new market close starts 7 December: closing auction moves to 3:30-3:40 pm, F&O runs to 3:45 pm and expiry settles on a 30-minute average",
+   "sources": [
+    "SEBI",
+    "Transclew",
+    "Business Upturn"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261207-06",
+    "sector": "Markets",
+    "kicker": "NEW FROM TODAY",
+    "headline": "The last 10 minutes just lost their *power*",
+    "stat": "₹289 cr",
+    "stat_label": "of option premium traded per minute on BSE in the auction window on expiry days, up from ₹141 crore before (SEBI)",
+    "source": "SEBI, Transclew, Business Upturn",
+    "slides": [
+     {
+      "heading": "What changes today",
+      "text": "All stocks trade to 3:30 pm. The closing auction runs 3:30 to 3:40 pm, and most F&O stays open until 3:45 pm.",
+      "stat": "3:45 pm"
+     },
+     {
+      "heading": "How we got here",
+      "text": "On 3 August, SEBI began setting the close of F&O stocks by auction. Expiring contracts were settled on that same auction price.",
+      "stat": "3 Aug"
+     },
+     {
+      "heading": "Then traders piled in",
+      "text": "Options kept trading during the auction. BSE premium per minute hit ₹289 crore, against ₹141 crore in the earlier 3:00 to 3:30 window.",
+      "stat": "2x"
+     },
+     {
+      "heading": "The fix: an average",
+      "text": "Expiring F&O now settles on the volume-weighted average price from 3:00 to 3:30 pm. One late spike counts far less.",
+      "stat": "30 min"
+     },
+     {
+      "heading": "Work it out",
+      "text": "Example: 90% of volume trades at 25,700 and 10% at 25,800. The average is 25,710. A 25,700 call pays 10 points, not 100.",
+      "stat": "10 vs 100"
+     },
+     {
+      "heading": "Who wins, who loses",
+      "text": "Loses: traders betting on the final minutes. Wins: hedgers and stock F&O holders, who can still adjust after seeing the close.",
+      "stat": "+5 min"
+     },
+     {
+      "heading": "The catch",
+      "text": "A stock's official close and its expiry price can now differ. SEBI's paper called this method interim. Watch this week's first expiry.",
+      "stat": "2 prices"
+     }
+    ]
+   },
+   "photo_query": "stock market trading screen close up",
+   "caption": "Today the Indian market closes differently.\n\nSince August, one short auction decided both a stock's closing price and what expiring F&O contracts paid. Traders crowded in: BSE option premium per minute doubled to ₹289 crore on expiry days.\nFrom today, expiry settles on the 3:00 to 3:30 pm average instead. A last-second spike moves your payout far less.\nCash trading ends 3:30 pm. Expiring index contracts stop at 3:30 pm. Other F&O runs to 3:45 pm.\nLong-term SIP investor? You don't need to do anything.\n\nSave this before your next expiry trade.\n\nFollow @sterling.insights for stories that move money.\nSources: SEBI, Transclew, Business Upturn",
+   "hashtags": [
+    "#sebi",
+    "#stockmarketindia",
+    "#nifty",
+    "#sensex",
+    "#banknifty",
+    "#futuresandoptions",
+    "#optionstrading",
+    "#nse",
+    "#bse",
+    "#trading",
+    "#investing",
+    "#markets",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a trading screen and the headline: The last 10 minutes just lost their power, with the stat ₹289 crore per minute.",
+   "first_comment": "From 8 Feb 2027, unfilled iceberg orders will also carry into the closing auction, fully visible, unless the trader opts out. Is a 30-minute average fairer than one auction price?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "Explainer: the home loan tenure trap. How an unchanged EMI after a rate rise can quietly add 27 months and about ₹11.8 lakh",
+   "sources": [
+    "RBI",
+    "Gujarat Samachar",
+    "Paisabazaar",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261207-09",
+    "sector": "Money",
+    "kicker": "EXPLAINER",
+    "headline": "Same EMI. *₹11.8 lakh* more.",
+    "stat": "27 months",
+    "stat_label": "added to a ₹50 lakh, 20-year loan if the rate goes from 8.5% to 9% and the EMI stays unchanged",
+    "source": "RBI, Gujarat Samachar, Paisabazaar, Sterling calculations",
+    "slides": [
+     {
+      "heading": "The trap",
+      "text": "When rates rise, banks often keep your EMI the same and stretch the loan instead. It feels painless, so many people never notice.",
+      "stat": "₹0 change"
+     },
+     {
+      "heading": "What an EMI really is",
+      "text": "On a new ₹50 lakh loan at 8.5%, the EMI is ₹43,391. In month one, ₹35,417 of that is interest. Only ₹7,974 cuts your debt.",
+      "stat": "82% interest"
+     },
+     {
+      "heading": "Now add half a percent",
+      "text": "At 9%, month-one interest is ₹37,500. With the same EMI, only ₹5,891 repays the loan. Your repayment speed falls 26%.",
+      "stat": "-26%"
+     },
+     {
+      "heading": "Two choices, two bills",
+      "text": "Raise the EMI by about ₹1,600: ₹3.8 lakh extra in total. Keep the EMI and stretch: about ₹11.8 lakh extra. Same rate rise.",
+      "stat": "3x"
+     },
+     {
+      "heading": "Why it matters now",
+      "text": "Five state-run banks raised repo-linked rates by 50 bps in days. Bank of Baroda's benchmark went from 8.15% to 8.65%.",
+      "stat": "+50 bps"
+     },
+     {
+      "heading": "Your right",
+      "text": "RBI rules say lenders must let you choose: a higher EMI, a longer loan, or a mix. You can also prepay part of the loan any time.",
+      "stat": "You choose"
+     },
+     {
+      "heading": "Before you act",
+      "text": "Don't drain your emergency fund to prepay. Check the EMIs left on your quarterly statement. Repo-linked loans reset within 3 months.",
+      "stat": "3 months"
+     }
+    ]
+   },
+   "photo_query": "house keys and calculator on wooden table",
+   "caption": "Your EMI didn't change. Your loan just got 27 months longer.\n\nTake ₹50 lakh over 20 years, with the rate going from 8.5% to 9%:\n➡️ Raise the EMI about ₹1,600 a month: ₹3.8 lakh extra in total\n➡️ Keep the EMI, stretch the loan: about ₹11.8 lakh extra\n\nWhy so big? Early EMIs are mostly interest. A small rate rise eats the part that repays your loan.\nRBI rules give you the choice, so ask your bank which option it applied. Figures are for a new loan and are illustrative, not advice.\n\nSend this to someone with a home loan.\n\nFollow @sterling.insights for stories that move money.\nSources: RBI, Gujarat Samachar, Paisabazaar, Sterling calculations",
+   "hashtags": [
+    "#homeloan",
+    "#emi",
+    "#personalfinance",
+    "#rbi",
+    "#reporate",
+    "#moneytips",
+    "#realestateindia",
+    "#financialliteracy",
+    "#loans",
+    "#banking",
+    "#homebuyers",
+    "#finance",
+    "#money",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with house keys and a calculator and the headline: Same EMI. ₹11.8 lakh more, with the stat 27 months.",
+   "first_comment": "RBI also bars lenders from stretching a loan so far that the EMI no longer covers the interest. Have you checked how many EMIs you have left?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "India-US trade deal: Goyal says first tranche is near; Indian goods face a proposed 25% US tariff without a deal or 17% with one",
+   "sources": [
+    "Mint",
+    "Fibre2Fashion",
+    "ANI (GTRI)",
+    "The Indian Eye"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261207-15",
+    "sector": "Trade",
+    "kicker": "INDIA-US DEAL",
+    "headline": "India's edge over rivals is just *1%*",
+    "stat": "17% or 25%",
+    "stat_label": "the proposed US tariff on Indian goods with a trade deal, or without one (up to 25%)",
+    "source": "Mint, Fibre2Fashion, ANI (GTRI), The Indian Eye",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "On Sunday, trade minister Piyush Goyal said India will soon finalise a 'good first tranche'. US negotiators were in Delhi last week.",
+      "stat": "6 Dec"
+     },
+     {
+      "heading": "How we got here",
+      "text": "India's US tariff hit 50%, then a February framework set 18%. US rules changed and, Goyal says, the deal was redrafted more than once.",
+      "stat": "50% to 18%"
+     },
+     {
+      "heading": "The new lever",
+      "text": "In November the US used Section 301, a law on unfair trade, to propose tariffs on 14 economies over excess factory capacity.",
+      "stat": "14 economies"
+     },
+     {
+      "heading": "The real number is the gap",
+      "text": "Buyers compare countries. With a deal, India pays 17%, Bangladesh 18%, Vietnam and China 20%. Without one, India goes up to 25%.",
+      "stat": "1 to 3 pts"
+     },
+     {
+      "heading": "Work it out",
+      "text": "On a $1,000 order, duty is $170 with a deal and $250 without. In thin-margin garments, $80 can decide who gets the order.",
+      "stat": "$80"
+     },
+     {
+      "heading": "What's at stake",
+      "text": "India sold $87.3 billion of goods to the US in FY26. Textiles and gems and jewellery are among the most exposed. Some goods are exempt.",
+      "stat": "$87.3B"
+     },
+     {
+      "heading": "The other view",
+      "text": "Think tank GTRI calls 17% 'bait' and wants India to reject the deal. Next: PM Modi visits Canada on 11-12 December for a separate pact.",
+      "stat": "11-12 Dec"
+     }
+    ]
+   },
+   "photo_query": "aerial container ship cargo port",
+   "caption": "17% or 25%? That gap could decide who makes America's clothes.\n\nTrade minister Piyush Goyal says the first part of an India-US deal is close. He has said that before.\nWith a deal, the US proposes 17% on Indian goods: 1 point below Bangladesh, 3 below Vietnam and China. Without one, up to 25%.\nOn a $1,000 order, that is $80 more in duty. India exported $87.3 billion to the US in FY26.\nThink tank GTRI disagrees: it calls the 17% rate bait and says India should refuse.\n\nDeal or no deal? Tell us below.\n\nFollow @sterling.insights for stories that move money.\nSources: Mint, Fibre2Fashion, ANI (GTRI), The Indian Eye",
+   "hashtags": [
+    "#indiaus",
+    "#tradedeal",
+    "#tariffs",
+    "#exports",
+    "#textiles",
+    "#gemsandjewellery",
+    "#surat",
+    "#tiruppur",
+    "#globaltrade",
+    "#economy",
+    "#msme",
+    "#business",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a container ship at port and the headline: India's edge over rivals is just 1%, with the stat 17% or 25%.",
+   "first_comment": "India sold about $34.4 billion more goods to the US than it bought in FY26. Should India sign at 17%, or hold out for better?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "Explainer: how Ajinomoto, the MSG maker, came to control about 95% of the insulating film inside advanced AI chips",
+   "sources": [
+    "Ajinomoto",
+    "Tom's Hardware",
+    "Croma Unboxed",
+    "TechTimes"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261207-19",
+    "sector": "Deep Tech",
+    "kicker": "HIDDEN GIANT",
+    "headline": "The MSG company *inside* AI chips",
+    "stat": "95%",
+    "stat_label": "of the world's ABF, the insulating film under advanced chips, comes from Ajinomoto",
+    "source": "Ajinomoto, Tom's Hardware, Croma Unboxed, TechTimes",
+    "slides": [
+     {
+      "heading": "You know the name",
+      "text": "In 1990s India, food stalls put up 'No MSG' signs because of Ajinomoto. Today the AI boom cannot run without the same company.",
+      "stat": "MSG"
+     },
+     {
+      "heading": "The odd phone call",
+      "text": "In 1996 a chipmaker asked for a film insulator. Ajinomoto had studied amino-acid chemistry beyond food since the 1970s. It took 4 months.",
+      "stat": "4 months"
+     },
+     {
+      "heading": "What the film does",
+      "text": "A chip's wiring is far too fine for a circuit board. A layered base bridges the two. ABF film keeps its copper layers from shorting.",
+      "stat": "ABF"
+     },
+     {
+      "heading": "Why AI needs so much",
+      "text": "Bigger chips need a larger base with more layers. Designs are moving from 3 layers a side to 11, and later 13. Each needs film.",
+      "stat": "3 to 11"
+     },
+     {
+      "heading": "The power move",
+      "text": "With factories full, Ajinomoto told customers in May it would raise film prices about 30%. Nearest rival Sekisui is at roughly 5% or less.",
+      "stat": "+30%"
+     },
+     {
+      "heading": "Who pays",
+      "text": "Film is a small part of the bill. One estimate says packaged AI chips cost 1-2% more. The real pain is waiting, not price.",
+      "stat": "1-2%"
+     },
+     {
+      "heading": "What to watch",
+      "text": "Analysts see the shortage growing from 10% to 21% in 2027. Ajinomoto plans 50% more capacity by 2030. Will rivals get there first?",
+      "stat": "2030"
+     }
+    ]
+   },
+   "photo_query": "computer processor chip macro close up",
+   "caption": "The company that made 'No MSG' signs famous now sits inside AI chips.\n\nAjinomoto makes ABF, a thin insulating film under advanced processors. It holds about 95% of the world market.\nIt started in 1996, when a chipmaker asked for help. The film took four months to perfect and reached the biggest CPU maker in 1999.\nNow AI chips need more layers of it. Factories are full and prices went up about 30% this year.\nThe lesson: the strongest monopolies are often parts nobody sees.\n\nShare this with someone who thinks AI is only Nvidia.\n\nFollow @sterling.insights for stories that move money.\nSources: Ajinomoto, Tom's Hardware, Croma Unboxed, TechTimes",
+   "hashtags": [
+    "#ajinomoto",
+    "#semiconductors",
+    "#aichips",
+    "#nvidia",
+    "#deeptech",
+    "#chipmaking",
+    "#hiddengiants",
+    "#monopoly",
+    "#supplychain",
+    "#businessstory",
+    "#technology",
+    "#business",
+    "#investing",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a close-up of a processor and the headline: The MSG company inside AI chips, with the stat 95%.",
+   "first_comment": "The scientist who led the film project, Nakamura, thought it might last 10 years. He is now Ajinomoto's CEO. Which other boring product secretly runs the world?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "Adani Ports buys bankrupt Karanja Terminal near Mumbai for ₹682 crore through insolvency and plans ₹2,000 crore to double its capacity",
+   "sources": [
+    "CNBC-TV18",
+    "Business Standard",
+    "IBBI",
+    "The Open Press"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261207-23p",
+    "sector": "Infrastructure",
+    "kicker": "PORTS",
+    "headline": "Adani paid *38x sales* for a bankrupt port",
+    "stat": "₹682 cr",
+    "stat_label": "paid by Adani Ports for Karanja Terminal, which had turnover of just ₹17.75 crore in FY26",
+    "source": "CNBC-TV18, Business Standard, IBBI, The Open Press",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Adani Ports took 100% of Karanja Terminal on 5 December, a day after the bankruptcy court approved its plan. It is its 17th Indian port.",
+      "stat": "17th port"
+     },
+     {
+      "heading": "Why a tiny business costs so much",
+      "text": "You can't easily copy a port. Karanja sits in the Mumbai harbour region, next to Nhava Sheva. The buyer pays for location, not sales.",
+      "stat": "Location"
+     },
+     {
+      "heading": "How it failed",
+      "text": "Lenders eased its debt in June 2021. It defaulted again in March 2023. Sales then fell from ₹81.8 crore to ₹17.75 crore in a year.",
+      "stat": "-78%"
+     },
+     {
+      "heading": "How insolvency works",
+      "text": "A court freezes the debts, bidders submit plans and lenders vote. If approved, the winner gets the company and old owners lose control.",
+      "stat": "IBC"
+     },
+     {
+      "heading": "A rare result",
+      "text": "Claims listed in December 2025 came to about ₹660 crore. The ₹682 crore plan is larger, though part of it is fresh equity.",
+      "stat": "₹660 cr"
+     },
+     {
+      "heading": "The real bet",
+      "text": "Adani plans over ₹2,000 crore across 10 years to double capacity to 10 million tonnes. Total bill: about 4x the purchase price.",
+      "stat": "10 MT"
+     },
+     {
+      "heading": "The risk, and what to watch",
+      "text": "A 10-year plan is slow, and larger Nhava Sheva is next door. For investors, cargo volumes matter more than the headline price.",
+      "stat": "10 years"
+     }
+    ]
+   },
+   "photo_query": "aerial shipping port cranes at dusk",
+   "caption": "Why pay ₹682 crore for a company with ₹17.75 crore of sales?\n\nAdani Ports just bought bankrupt Karanja Terminal near Mumbai. That is about 38 times its FY26 turnover.\nThe reason is scarcity. A harbour site next to Nhava Sheva is very hard to build again.\nAdani plans over ₹2,000 crore more to double capacity to 10 million tonnes in 10 years.\nThe surprise: the plan is bigger than the roughly ₹660 crore of claims creditors had listed a year ago.\n\nSmart buy or too pricey?\n\nFollow @sterling.insights for stories that move money.\nSources: CNBC-TV18, Business Standard, IBBI, The Open Press",
+   "hashtags": [
+    "#adaniports",
+    "#ports",
+    "#infrastructure",
+    "#insolvency",
+    "#ibc",
+    "#nclt",
+    "#mumbai",
+    "#mergersandacquisitions",
+    "#logistics",
+    "#shipping",
+    "#stockmarketindia",
+    "#business",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with port cranes at dusk and the headline: Adani paid 38x sales for a bankrupt port, with the stat ₹682 crore.",
+   "first_comment": "Karanja's former parent was listed on London's AIM market and said it had offered to repay all the debt. Would you pay 38x sales for a location?"
+  }
+ }
+}
