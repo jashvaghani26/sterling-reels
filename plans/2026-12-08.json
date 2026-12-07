@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-08",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "Tesla and SpaceX call off merger talks over valuation; Tesla falls 10.36% and loses a record $168 billion in one day",
+   "sources": [
+    "Yahoo Finance",
+    "CNBC",
+    "TechCrunch",
+    "Kotak Neo"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261208-06",
+    "sector": "Global",
+    "kicker": "BREAKING",
+    "headline": "Tesla lost *1.6 TCS* in one day",
+    "stat": "$168 billion",
+    "stat_label": "wiped off Tesla on Monday, its biggest one-day loss ever. TCS is worth about ₹9.63 lakh crore; this was about ₹15.6 lakh crore",
+    "source": "Yahoo Finance, CNBC, TechCrunch, Kotak Neo",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Tesla and SpaceX ended merger talks on Monday. They could not agree on terms, including valuation. Tesla fell 10.36%, SpaceX 2.89%.",
+      "stat": "-10.36%"
+     },
+     {
+      "heading": "How we got here",
+      "text": "On 20 October, Musk said both firms had formed committees to study a deal. From 23 November, Tesla rose about 10% on merger hopes.",
+      "stat": "+10%"
+     },
+     {
+      "heading": "Why Musk couldn't just say yes",
+      "text": "He runs both firms, so he stepped out. Independent directors negotiated, and a yes needed over 50% of all Tesla shares. Not voting = no.",
+      "stat": ">50%"
+     },
+     {
+      "heading": "Price broke it",
+      "text": "Analyst Dan Ives says Tesla needed to be valued above $475 a share for a deal. It closed near $368, so it would have to rise about 29%.",
+      "stat": "$475 vs $368"
+     },
+     {
+      "heading": "Work it out",
+      "text": "Put ₹1 lakh in near the $425 peak on Thursday. At $368 it is worth about ₹86,600, before currency moves. Two trading days.",
+      "stat": "-₹13,400"
+     },
+     {
+      "heading": "The hurdle few mention",
+      "text": "SpaceX holds US defence contracts. TechCrunch notes a merger would reportedly have forced Tesla to sell its China operations.",
+      "stat": "China"
+     },
+     {
+      "heading": "What to watch",
+      "text": "Ives still thinks a deal could happen one day. The lesson: a price built on a rumour can vanish faster than it arrived.",
+      "stat": "2 weeks, 1 day"
+     }
+    ]
+   },
+   "photo_query": "electric car charging station at night",
+   "caption": "Tesla took two weeks to price in a SpaceX merger. It took one Monday to price it out.\n\nThe $168 billion lost is about ₹15.6 lakh crore, roughly 1.6 times the whole of TCS.\nWhy it failed: the two sides could not agree on valuation, and Musk could not force it. He runs both companies, so independent directors had to negotiate.\nOwn a US or Nasdaq fund? You may hold Tesla without knowing it. Example: if it is 3% of your fund, this fall alone cost you about 0.3%.\n\nSave this before you buy the next merger rumour.\n\nFollow @sterling.insights for stories that move money.\nSources: Yahoo Finance, CNBC, TechCrunch, Kotak Neo",
+   "hashtags": [
+    "#tesla",
+    "#spacex",
+    "#elonmusk",
+    "#usstocks",
+    "#nasdaq",
+    "#wallstreet",
+    "#stockmarket",
+    "#mergers",
+    "#investing",
+    "#technews",
+    "#markets",
+    "#business",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with an electric car charging at night and the headline: Tesla lost 1.6 TCS in one day, with the stat $168 billion.",
+   "first_comment": "Tesla's previous record one-day loss was $164 billion on 5 November, and that was also about merger doubts. Would you want Tesla and SpaceX as one company?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "Nifty IT jumps 4.62% to its highest since February as investors leave AI stocks; TCS is up 35% from its low but still about 20% below its high",
+   "sources": [
+    "Upstox",
+    "Kotak Neo",
+    "Trade Brains"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261208-09",
+    "sector": "Markets",
+    "kicker": "IT RALLY",
+    "headline": "TCS is up 35%. It's still *down 20%.*",
+    "stat": "+4.62%",
+    "stat_label": "Nifty IT on Monday, its highest close since February, one session after the US Nasdaq fell 2.37%",
+    "source": "Upstox, Kotak Neo, Trade Brains",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Nifty IT jumped 4.62% to 34,443.95 on Monday. LTM rose 6.5%, Coforge 6.1%, HCL Tech 5.3% and TCS 4.6%.",
+      "stat": "34,443.95"
+     },
+     {
+      "heading": "The odd part",
+      "text": "US tech fell hard on Friday and Indian IT rose. Investors are using it as an 'anti-AI trade': tech without the giant chip bills.",
+      "stat": "Opposite ways"
+     },
+     {
+      "heading": "How we got here",
+      "text": "For months, the fear was that AI would replace IT services. Nifty IT hit a low on 1 July. By Monday morning it had regained about 32%.",
+      "stat": "+32%"
+     },
+     {
+      "heading": "The maths trap",
+      "text": "TCS fell from ₹3,350 to ₹1,976.80, or 41%. A 41% fall needs a 69% gain to recover. So +35% still leaves it 20% short.",
+      "stat": "-41% needs +69%"
+     },
+     {
+      "heading": "Work it out",
+      "text": "₹1 lakh in TCS at its 52-week high fell to ₹59,000. Today it is about ₹79,600. It still needs to rise about 26% to break even.",
+      "stat": "₹79,600"
+     },
+     {
+      "heading": "Who's buying",
+      "text": "Foreign investors put ₹9,029 crore into Indian IT in November. A strong dollar helps too: IT firms bill in dollars and pay in rupees.",
+      "stat": "₹9,029 cr"
+     },
+     {
+      "heading": "The other side",
+      "text": "ICICI Pru's S Naren stays cautious on IT. If the US slows, clients cut tech budgets. Next trigger: the Fed on 9 December.",
+      "stat": "9 Dec"
+     }
+    ]
+   },
+   "photo_query": "modern glass office building india dusk",
+   "caption": "Up 35% and still down 20%. How?\n\nTCS fell 41% from its 52-week high. Losses and gains are not equal: a 41% fall needs a 69% rise just to get back to zero.\nThat is why Monday's huge IT rally still leaves many holders in the red.\n➡️ Nifty IT: +4.62%, highest close since February\n➡️ Foreign buying in IT in November: ₹9,029 crore\n➡️ Why now: money is moving out of expensive AI stocks\nThe catch: some big fund managers are still cautious. This is not advice.\n\nSend this to a friend who is 'averaging down'.\n\nFollow @sterling.insights for stories that move money.\nSources: Upstox, Kotak Neo, Trade Brains",
+   "hashtags": [
+    "#niftyit",
+    "#tcs",
+    "#infosys",
+    "#itstocks",
+    "#stockmarketindia",
+    "#nifty",
+    "#sensex",
+    "#investing",
+    "#hcltech",
+    "#ai",
+    "#markets",
+    "#finance",
+    "#wealth",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a glass office building and the headline: TCS is up 35%. It's still down 20%, with the stat plus 4.62%.",
+   "first_comment": "A 50% fall needs a 100% gain to recover. A 10% fall needs only 11%. Are you holding IT stocks, buying more, or getting out?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "Explainer: India's 800 kV power highways. Why the Barmer to South Kalamb HVDC line uses DC, and how a ₹25,000 crore wire could cost ₹2 per unit if it sits idle",
+   "sources": [
+    "Business Standard",
+    "HVDC World",
+    "GreentechLead",
+    "Hitachi Energy",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261208-15",
+    "sector": "Energy",
+    "kicker": "EXPLAINER",
+    "headline": "Solar is cheap. *The wire isn't.*",
+    "stat": "₹3,244 crore",
+    "stat_label": "a year: what Power Grid will charge for one 1,000 km line carrying Rajasthan's solar power to Maharashtra",
+    "source": "Business Standard, HVDC World, GreentechLead, Hitachi Energy, Sterling calculations",
+    "slides": [
+     {
+      "heading": "The problem",
+      "text": "Rajasthan makes the sunshine, but big users are far away. Lines for 15.5 GW of its clean power are ready. Another 51.5 GW is being built.",
+      "stat": "51.5 GW to go"
+     },
+     {
+      "heading": "The fix: an electric highway",
+      "text": "A 1,000 km line will carry 6,000 MW from Barmer to Maharashtra. Tata Projects just won ₹4,000 crore-plus of the work.",
+      "stat": "6,000 MW"
+     },
+     {
+      "heading": "Why 800,000 volts?",
+      "text": "Current heats wires and wastes power. Double the voltage and you halve the current. That cuts the heat loss to one quarter.",
+      "stat": "2x volts = ¼ loss"
+     },
+     {
+      "heading": "Why DC, when homes use AC?",
+      "text": "Over 1,000 km, DC lines lose about 3.5% against 6.7% for AC. The line is also cheaper: about ₹3.4 crore a km against ₹5.7 crore.",
+      "stat": "3.5% vs 6.7%"
+     },
+     {
+      "heading": "So why not DC everywhere?",
+      "text": "Each end needs a costly converter station, which loses 0.6 to 1% too. DC usually pays off only beyond about 300 to 800 km.",
+      "stat": "300-800 km"
+     },
+     {
+      "heading": "Work it out",
+      "text": "You pay for the line even when it's empty. In use 30% of the time, it costs about ₹2.06 a unit. At 50%, about ₹1.23.",
+      "stat": "₹2.06 to ₹1.23"
+     },
+     {
+      "heading": "Who wins, what to watch",
+      "text": "Winners: Power Grid, GE Vernova and battery makers, as storage fills the line after sunset. Risk: land delays. Build time: 4 years-plus.",
+      "stat": "48 months"
+     }
+    ]
+   },
+   "photo_query": "high voltage transmission towers at sunset",
+   "caption": "The sun is free. Moving it 1,000 km costs ₹3,244 crore a year.\n\nThat is the yearly charge for one new line from Barmer in Rajasthan to Maharashtra. And it must be paid whether the line is full or empty.\n➡️ Used 30% of the time: about ₹2.06 a unit\n➡️ Used 50% of the time: about ₹1.23 a unit\nThat gap is the real reason batteries matter. They keep the wire busy after sunset.\nOur sums use 6,000 MW and ignore losses, so treat them as a guide.\n\nSave this: it explains the next decade of Indian energy.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard, HVDC World, GreentechLead, Hitachi Energy, Sterling calculations",
+   "hashtags": [
+    "#energy",
+    "#solarenergy",
+    "#powergrid",
+    "#renewableenergy",
+    "#hvdc",
+    "#tataprojects",
+    "#rajasthan",
+    "#infrastructure",
+    "#engineering",
+    "#electricity",
+    "#cleanenergy",
+    "#batterystorage",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with high-voltage towers at sunset and the headline: Solar is cheap. The wire isn't, with the stat ₹3,244 crore a year.",
+   "first_comment": "India's Raigarh to Pugalur line already runs 1,830 km at 800 kV and can serve about 80 million people. Should India build more lines or more batteries first?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "Explainer: how a 'safe' government bond paying 6.5% earned about 1.35% in a year, and why the maths now works the other way at 7.29%",
+   "sources": [
+    "World Government Bonds",
+    "SquawkNews",
+    "INDmoney",
+    "Trade Brains",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261208-19",
+    "sector": "Money",
+    "kicker": "EXPLAINER",
+    "headline": "The 'safe' 6.5% bond that *paid 1.35%*",
+    "stat": "7.29%",
+    "stat_label": "India's 10-year government bond yield on Monday, up from about 6.5% a year ago",
+    "source": "World Government Bonds, SquawkNews, INDmoney, Trade Brains, Sterling calculations",
+    "slides": [
+     {
+      "heading": "The puzzle",
+      "text": "A year ago, a 10-year government bond paid about 6.5%. The government paid every rupee. Yet your one-year return was about 1.35%.",
+      "stat": "6.5% to 1.35%"
+     },
+     {
+      "heading": "The seesaw",
+      "text": "New bonds now pay 7.29%. Nobody will pay full price for your old 6.5% one. So its price drops until both are equally attractive.",
+      "stat": "Rates ↑ price ↓"
+     },
+     {
+      "heading": "Work it out",
+      "text": "₹1 lakh in that bond is now worth about ₹94,850. Add ₹6,500 of interest and you have ₹1,01,350. Your gain: ₹1,350.",
+      "stat": "₹1,350"
+     },
+     {
+      "heading": "Longer means riskier",
+      "text": "The longer a bond runs, the harder it swings. Five 10-year gilt funds lost 0.72% (median) over three months to November.",
+      "stat": "-0.72%"
+     },
+     {
+      "heading": "Now flip it",
+      "text": "Buy at 7.29%. If yields fall 1 point in a year, you make about 14%. If they rise 1 point, you still make about 1%.",
+      "stat": "+14% or +1%"
+     },
+     {
+      "heading": "Why the odds changed",
+      "text": "A higher starting yield is a cushion. By our maths, yields must jump about 1.2 points in a year before this bond loses money.",
+      "stat": "1.2 points"
+     },
+     {
+      "heading": "The catch",
+      "text": "Inflation was 6.09% in October, so the real return is thin. S Naren calls bonds a contrarian bet. Need cash soon? Stay short-term.",
+      "stat": "6.09%"
+     }
+    ]
+   },
+   "photo_query": "indian rupee notes and coins stack close up",
+   "caption": "Can you lose money on a bond the government never fails to pay? Yes, on paper.\n\nWhen interest rates rise, older bonds paying less become less attractive, so their prices fall. A 10-year bond bought a year ago at 6.5% has returned only about 1.35%.\nNow the same seesaw may help new buyers. Starting at 7.29%:\n➡️ Yields fall 1 point: about +14% in a year\n➡️ Yields rise 1 point: about +1%\nHold to maturity and you get your full money back either way. These are simple illustrations before tax, not advice.\n\nSave this before you pick a debt fund.\n\nFollow @sterling.insights for stories that move money.\nSources: World Government Bonds, SquawkNews, INDmoney, Trade Brains, Sterling calculations",
+   "hashtags": [
+    "#bonds",
+    "#personalfinance",
+    "#debtfunds",
+    "#mutualfunds",
+    "#rbi",
+    "#investing",
+    "#interestrates",
+    "#financialliteracy",
+    "#moneytips",
+    "#gsec",
+    "#wealth",
+    "#finance",
+    "#money",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with rupee notes and coins and the headline: The safe 6.5% bond that paid 1.35%, with the stat 7.29%.",
+   "first_comment": "In July 2020 India's 10-year yield was just 5.76%. In September 2018 it was 8.18%. Where do you keep safe money: FD, gilt fund or gold?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "Fortis to buy parent IHH's Gleneagles India hospitals for ₹2,182 crore in shares, with IHH adding ₹2,000 crore; the hospitals earn half of Fortis's margin",
+   "sources": [
+    "Upstox",
+    "CNBC-TV18",
+    "Kotak Neo",
+    "DSIJ",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261208-23p",
+    "sector": "Healthcare",
+    "kicker": "BIG DEAL",
+    "headline": "Fortis is buying hospitals *from its own boss*",
+    "stat": "₹2,182 crore",
+    "stat_label": "for 6 Gleneagles hospitals, paid in Fortis shares to its biggest shareholder, Malaysia's IHH",
+    "source": "Upstox, CNBC-TV18, Kotak Neo, DSIJ, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "After market hours on Monday, Fortis said it will buy 99.2% of Gleneagles India: six hospitals and about 900 beds in four cities.",
+      "stat": "900 beds"
+     },
+     {
+      "heading": "No cash changes hands",
+      "text": "Fortis will issue 2.57 crore shares at ₹850 to IHH. Separately, IHH will put in ₹2,000 crore. Its stake goes from 31.2% to 35.4%.",
+      "stat": "31.2% to 35.4%"
+     },
+     {
+      "heading": "How we got here",
+      "text": "IHH won control of Fortis in 2018 after a bidding war. It ran Gleneagles separately, and Fortis already manages those hospitals.",
+      "stat": "Since 2018"
+     },
+     {
+      "heading": "The real bet: margins",
+      "text": "Gleneagles expects ₹133 crore EBITDA (operating profit) on ₹1,186 crore sales this year. That's 11%. Fortis earns about 22%.",
+      "stat": "11% vs 22%"
+     },
+     {
+      "heading": "Work it out",
+      "text": "The price is about 17.5 times that profit. If Fortis lifts margins to 22%, profit nearly doubles and the multiple drops to about 9.",
+      "stat": "17.5x to 9x"
+     },
+     {
+      "heading": "The fine print",
+      "text": "The 17.5x flatters a little. The profit counts all of the Mumbai hospital, but the price leaves out the 35% that others own.",
+      "stat": "35%"
+     },
+     {
+      "heading": "Your bill, and what's next",
+      "text": "Fortis's revenue per patient rose 6.8% to ₹2.1 lakh. At that pace it hits ₹2.9 lakh in 5 years. Next: the shareholder vote.",
+      "stat": "₹2.9 lakh"
+     }
+    ]
+   },
+   "photo_query": "modern hospital corridor empty",
+   "caption": "When your biggest shareholder is also the seller, check the price.\n\nFortis is buying six Gleneagles hospitals from IHH, the Malaysian group that controls Fortis. Payment is in Fortis shares, so IHH ends up owning more.\nThe bet: these hospitals earn about 11% margins, while Fortis earns about 22%. Close that gap and a 17.5x price becomes about 9x.\nThe safeguards: an independent PwC valuation and a shareholder vote.\nFor patients: hospital bills keep climbing, so check your health cover. Not investment advice.\n\nFollow the money, not the headline.\n\nFollow @sterling.insights for stories that move money.\nSources: Upstox, CNBC-TV18, Kotak Neo, DSIJ, Sterling calculations",
+   "hashtags": [
+    "#fortis",
+    "#hospitals",
+    "#healthcare",
+    "#ihh",
+    "#mergers",
+    "#stockmarketindia",
+    "#gleneagles",
+    "#healthinsurance",
+    "#investing",
+    "#dealnews",
+    "#mumbai",
+    "#bengaluru",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a hospital corridor and the headline: Fortis is buying hospitals from its own boss, with the stat ₹2,182 crore.",
+   "first_comment": "Fortis wants 12,000 beds in the next few years. This deal adds about 900. Is your health cover above ₹10 lakh yet?"
+  }
+ }
+}
