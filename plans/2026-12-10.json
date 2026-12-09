@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-10",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "Fed raises rates 25 bps to 4%-4.25% in a unanimous vote, defying Trump; dot plot points to about 50 bps more hikes in 2027 and the S&P 500 falls 1.2%",
+   "sources": [
+    "CBS News",
+    "Bondsavvy",
+    "Al Jazeera",
+    "RBI",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261210-06",
+    "sector": "Global Markets",
+    "kicker": "FED HIKES",
+    "headline": "Trump asked for a cut. *The Fed hiked.*",
+    "stat": "4%-4.25%",
+    "stat_label": "the new US policy rate after a 25 bps hike on 9 December, the highest since October 2025",
+    "source": "CBS News, Bondsavvy, Al Jazeera, RBI, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "The Fed raised rates by 0.25 points to 4%-4.25%. The vote was unanimous, despite public pressure from President Trump for a cut.",
+      "stat": "+0.25 pts"
+     },
+     {
+      "heading": "Why it hiked",
+      "text": "The Fed now sees 2026 PCE inflation at 3.7%, nearly double its 2% goal. Chair Kevin Warsh: 'Inflation is too high, and our job is to get it down.'",
+      "stat": "3.7% vs 2%"
+     },
+     {
+      "heading": "Second hike this year",
+      "text": "The Fed also hiked in September, then held in October. This is a full reversal from the rate cuts markets expected a year ago.",
+      "stat": "2 hikes in 2026"
+     },
+     {
+      "heading": "More to come",
+      "text": "The median dot puts rates at 4.50%-4.75% by end-2027. Nine officials see 50 bps more of hikes, eight see 75 bps.",
+      "stat": "4.6% in 2027"
+     },
+     {
+      "heading": "Market reaction",
+      "text": "The S&P 500 fell 1.2% to 7,169. The US 2-year yield sat at 4.78% and the 10-year at 4.92% on the day.",
+      "stat": "-1.2%"
+     },
+     {
+      "heading": "What it means for India",
+      "text": "RBI hiked 50 bps to 6% on 4 December. When US rates rise too, the gap that pulls foreign money into India narrows. Watch the rupee and FPI flows.",
+      "stat": "6% vs 4.25%"
+     },
+     {
+      "heading": "What to watch",
+      "text": "US inflation data and the next Fed meeting in late January. Two central banks hiking at once means costlier EMIs may last into 2027.",
+      "stat": "Next: January"
+     }
+    ]
+   },
+   "photo_query": "neoclassical government building columns blue sky",
+   "caption": "The US President asked for a cut. The Fed hiked anyway.\n\n➡️ US rates now 4%-4.25%, highest since October 2025\n➡️ Vote: unanimous\n➡️ Officials see about 50 bps more hikes in 2027\n➡️ S&P 500 fell 1.2% on the day\nFor India: RBI is at 6% after its own hike. When both central banks tighten, foreign money gets pickier, and cheap loans stay far away.\n\nSave this before your next EMI reset.\n\nFollow @sterling.insights for stories that move money.\nSources: CBS News, Bondsavvy, Al Jazeera, RBI, Sterling calculations",
+   "hashtags": [
+    "#federalreserve",
+    "#fed",
+    "#interestrates",
+    "#kevinwarsh",
+    "#ratehike",
+    "#inflation",
+    "#wallstreet",
+    "#sp500",
+    "#rbi",
+    "#rupee",
+    "#fpi",
+    "#stockmarketindia",
+    "#economy",
+    "#finance",
+    "#business"
+   ],
+   "alt_text": "Carousel cover showing a columned government building with the headline: Trump asked for a cut. The Fed hiked. Stat: 4%-4.25%.",
+   "first_comment": "The Fed now projects 2026 US growth at 2.9% even with rates rising. Strong growth plus 3.7% inflation is why it won't blink. Will RBI have to hike again in February?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "Swiggy's Instamart to exit about 10 smaller cities after cutting 340 jobs; Swiggy rebounds from a record low and rival Eternal crosses $40 billion in market cap",
+   "sources": [
+    "Times of India",
+    "India Today",
+    "NDTV",
+    "Moneycontrol",
+    "Business Standard",
+    "Kotak Institutional Equities",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261210-09",
+    "sector": "Startups",
+    "kicker": "QUICK COMMERCE",
+    "headline": "Swiggy retreats. *Its shares jump.*",
+    "stat": "₹895 crore",
+    "stat_label": "Instamart's adjusted EBITDA loss in one quarter (Q2 FY27), up from ₹778 crore the quarter before",
+    "source": "Times of India, India Today, NDTV, Moneycontrol, Business Standard, Kotak Institutional Equities, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Instamart plans to exit about 10 smaller cities, mostly Tier-II and III. It has already cut around 340 jobs, mainly in corporate roles.",
+      "stat": "10 cities"
+     },
+     {
+      "heading": "The market loved it",
+      "text": "Swiggy hit its 10% upper circuit at ₹192.1 on Wednesday, then closed 4.5% higher at ₹182.7, bouncing off a record low.",
+      "stat": "+4.5%"
+     },
+     {
+      "heading": "Why retreat?",
+      "text": "Losses are growing. Instamart's contribution margin fell to minus 1% of order value. Every new order still loses money before rent and salaries.",
+      "stat": "-1% margin"
+     },
+     {
+      "heading": "Work it out",
+      "text": "₹895 crore lost on ₹6,553 crore of orders: about ₹13.7 for every ₹100 you spend. Across 1,240 dark stores, that's ~₹24 lakh lost per store each month.",
+      "stat": "₹13.7 per ₹100"
+     },
+     {
+      "heading": "The winner",
+      "text": "Rival Eternal (Blinkit) rose almost 7% to a record ₹405.6. Its value hit about ₹3.8 lakh crore ($41.9 billion), past ITC and Bajaj Auto.",
+      "stat": "$41.9 billion"
+     },
+     {
+      "heading": "Scale gap",
+      "text": "Blinkit's orders were worth ₹20,940 crore in the same quarter, about 3.2x Instamart's. And Blinkit's price premium over the cheapest rival fell to 12% from 28%.",
+      "stat": "3.2x"
+     },
+     {
+      "heading": "What to watch",
+      "text": "Which cities go, and whether Zepto, Flipkart Minutes and Amazon Now fill the gap. In quick commerce, size now decides who survives.",
+      "stat": "Q3 results"
+     }
+    ]
+   },
+   "photo_query": "delivery scooter parked city street night",
+   "caption": "Swiggy announced it is shrinking. Investors cheered.\n\nInstamart will leave about 10 smaller cities after cutting 340 jobs.\n➡️ Loss last quarter: ₹895 crore\n➡️ That's about ₹13.7 lost on every ₹100 of orders\n➡️ Rival Eternal hit a record $41.9 billion value\nThe message from the market: stop chasing growth, start making money.\nOur per-store and per-₹100 numbers are Sterling estimates. Not advice.\n\nTag a friend who orders on 10-minute apps.\n\nFollow @sterling.insights for stories that move money.\nSources: Times of India, India Today, NDTV, Moneycontrol, Business Standard, Kotak Institutional Equities, Sterling calculations",
+   "hashtags": [
+    "#swiggy",
+    "#instamart",
+    "#blinkit",
+    "#eternal",
+    "#zomato",
+    "#quickcommerce",
+    "#zepto",
+    "#startupindia",
+    "#layoffs",
+    "#darkstores",
+    "#stockmarketindia",
+    "#ecommerce",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a delivery scooter on a city street at night and the headline: Swiggy retreats. Its shares jump. Stat: ₹895 crore.",
+   "first_comment": "Instamart still opened 69 new stores last quarter, even as losses grew. Expanding and exiting at once. Is quick commerce in small cities a dead end, or just too early?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "GIFT City's India International Depository links with Euroclear Bank, letting Indians hold foreign securities in their own names across 50+ markets; LRS overseas investing up 56% to $2.65 billion in FY26",
+   "sources": [
+    "Free Press Journal",
+    "India International Depository",
+    "RBI",
+    "IFSCA",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261210-15",
+    "sector": "GIFT City",
+    "kicker": "GLOBAL INVESTING",
+    "headline": "Foreign shares, *in an Indian demat*",
+    "stat": "50+ markets",
+    "stat_label": "now reachable through India International Depository's new link with Euroclear Bank, announced 8 December",
+    "source": "Free Press Journal, India International Depository, RBI, IFSCA, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "India International Depository (IID), based in GIFT City, linked with Euroclear Bank, one of the world's biggest settlement systems.",
+      "stat": "IID + Euroclear"
+     },
+     {
+      "heading": "What it unlocks",
+      "text": "IID says the link reaches 100+ countries and 50+ markets. Investors with an IID demat account can hold foreign securities in their own name.",
+      "stat": "100+ countries"
+     },
+     {
+      "heading": "Why it matters",
+      "text": "Today, many Indians buy US stocks through apps where a foreign broker holds the shares. Holding them in your own name means clearer ownership.",
+      "stat": "Your name"
+     },
+     {
+      "heading": "The demand is real",
+      "text": "Indians sent $2.65 billion abroad for foreign stocks and bonds in FY26 under RBI's LRS route, up about 56% from $1.70 billion a year earlier.",
+      "stat": "+56%"
+     },
+     {
+      "heading": "What comes next",
+      "text": "GIFT IFSC exchanges are considering cross-listing foreign securities, including ETFs. No timetable has been given yet.",
+      "stat": "ETFs next?"
+     },
+     {
+      "heading": "Who is in charge",
+      "text": "IID is regulated by IFSCA, GIFT City's own regulator. LRS limits still apply when your money leaves India, so the rules on tax and TCS don't vanish.",
+      "stat": "IFSCA"
+     },
+     {
+      "heading": "The big picture",
+      "text": "GIFT City is trying to keep global investing inside India's system, instead of sending it to Singapore or Dubai platforms.",
+      "stat": "Onshore offshore"
+     }
+    ]
+   },
+   "photo_query": "modern glass office towers city skyline dusk",
+   "caption": "You may soon own foreign shares in an Indian demat, in your own name.\n\nGIFT City's India International Depository just linked with Euroclear Bank.\n➡️ Reach: 100+ countries, 50+ markets\n➡️ Indians invested $2.65 billion abroad in FY26, up ~56%\n➡️ Next idea: foreign ETFs on GIFT City exchanges, no date yet\nThis is plumbing, not a product launch, so check fees and LRS rules before you jump in. Not advice.\n\nSave this for when you start investing globally.\n\nFollow @sterling.insights for stories that move money.\nSources: Free Press Journal, India International Depository, RBI, IFSCA, Sterling calculations",
+   "hashtags": [
+    "#giftcity",
+    "#ifsc",
+    "#euroclear",
+    "#globalinvesting",
+    "#usstocks",
+    "#lrs",
+    "#demat",
+    "#ifsca",
+    "#investing",
+    "#personalfinance",
+    "#stockmarket",
+    "#gujarat",
+    "#finance",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with glass office towers at dusk and the headline: Foreign shares, in an Indian demat. Stat: 50+ markets.",
+   "first_comment": "Overseas investing by Indians jumped from $1.70 billion to $2.65 billion in one year. Would you buy US stocks through GIFT City instead of a foreign app?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "Uday Kotak says India's research and innovation spend is 'not even 1%' of revenues and floats mandatory corporate R&D spending, like the 2% CSR rule",
+   "sources": [
+    "Business Standard",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261210-19",
+    "sector": "Deep Tech",
+    "kicker": "BIG IDEA",
+    "headline": "Make R&D compulsory, *like CSR?*",
+    "stat": "<1%",
+    "stat_label": "of revenues spent on research and innovation by Indian companies, says Uday Kotak",
+    "source": "Business Standard, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What he said",
+      "text": "Speaking in Mumbai on Wednesday, Uday Kotak said India's research and innovation spend is 'not even 1 per cent' of revenues. Too low for a top-2 economy aspirant.",
+      "stat": "<1%"
+     },
+     {
+      "heading": "His idea",
+      "text": "Consider making companies spend on early-stage tech research and startups, by rule. India already forces 2% of profits into CSR.",
+      "stat": "Like 2% CSR"
+     },
+     {
+      "heading": "There's a precedent",
+      "text": "Banks must already send 40% of lending to priority sectors like farms and small firms. Kotak's idea copies that logic for innovation.",
+      "stat": "40% PSL"
+     },
+     {
+      "heading": "Why it matters",
+      "text": "Six to seven of America's top 10 companies by value are tech firms, built on research. India's top 10 has far fewer.",
+      "stat": "6-7 of 10"
+     },
+     {
+      "heading": "The money exists",
+      "text": "India's mutual funds now manage over ₹80 trillion, ₹50 trillion of it in equity. Savings are flowing. Very little reaches deep tech.",
+      "stat": "₹80 trillion"
+     },
+     {
+      "heading": "The catch",
+      "text": "Kotak says PE funds want 20%+ returns, and early-stage investors mid-20s to 30s. Research is slow and risky, so the market alone won't fund it.",
+      "stat": "20%-30% hurdle"
+     },
+     {
+      "heading": "The debate",
+      "text": "Critics will say forced spending becomes box-ticking, as with some CSR. Supporters say chips, AI and energy won't wait. Where do you stand?",
+      "stat": "Your call"
+     }
+    ]
+   },
+   "photo_query": "laboratory microscope glowing blue light close up",
+   "caption": "India forces companies to spend on CSR. Should it force them to spend on R&D?\n\nUday Kotak says Indian firms spend 'not even 1 per cent' of revenues on research and innovation.\n➡️ His idea: a mandatory spend, like the 2% CSR rule\n➡️ Precedent: banks already send 40% of loans to priority sectors\n➡️ The money is there: ₹80 trillion in mutual funds\nThe country that wants chips, AI and clean energy can't keep buying the tech from others.\n\nComment YES or NO: should R&D spending be compulsory?\n\nFollow @sterling.insights for stories that move money.\nSources: Business Standard, Sterling calculations",
+   "hashtags": [
+    "#udaykotak",
+    "#research",
+    "#innovation",
+    "#deeptech",
+    "#rnd",
+    "#csr",
+    "#startupindia",
+    "#semiconductors",
+    "#venturecapital",
+    "#makeinindia",
+    "#economy",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with a microscope under blue lab light and the headline: Make R&D compulsory, like CSR? Stat: under 1%.",
+   "first_comment": "Kotak recalled his group started selling mutual funds in 1998; the industry now manages over ₹80 trillion. Could a mandatory R&D rule do for deep tech what SIPs did for funds?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "Carlsberg values its India unit, the country's second-largest brewer, at about ₹24,500 crore ($2.7 billion) for an IPO that could launch as early as next week",
+   "sources": [
+    "Business Line via TradingView",
+    "Sterling calculations"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261210-23p",
+    "sector": "IPO",
+    "kicker": "BEER IPO",
+    "headline": "India's No. 2 brewer is *going public*",
+    "stat": "$2.7 billion",
+    "stat_label": "the valuation Carlsberg has reportedly set for Carlsberg India Ltd's IPO, about ₹24,500 crore",
+    "source": "Business Line via TradingView, Sterling calculations",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Denmark's Carlsberg has finalised a valuation of about ₹24,500 crore ($2.7 billion) for the IPO of its Indian arm, say people familiar with the matter.",
+      "stat": "₹24,500 crore"
+     },
+     {
+      "heading": "Who it is",
+      "text": "Carlsberg India Ltd is the country's second-largest brewer. A listing would let Indian investors own a slice of the beer market directly.",
+      "stat": "No. 2"
+     },
+     {
+      "heading": "When",
+      "text": "The offer could launch as early as next week, adding to a packed December IPO calendar.",
+      "stat": "Next week?"
+     },
+     {
+      "heading": "Why now",
+      "text": "Global parents are cashing in on India's high market valuations. Listing here often values a unit richer than it would be valued abroad.",
+      "stat": "Cash-in season"
+     },
+     {
+      "heading": "What to check",
+      "text": "Is it new money for growth, or the parent selling shares? Beer is heavily taxed and state-regulated in India, so margins depend on policy.",
+      "stat": "Read the RHP"
+     }
+    ]
+   },
+   "photo_query": "beer bottles conveyor brewery production line",
+   "caption": "India's second-largest brewer is heading to the stock market.\n\nCarlsberg has reportedly valued Carlsberg India at about ₹24,500 crore ($2.7 billion).\n➡️ The IPO could open as early as next week\n➡️ It joins a crowded December IPO line-up\nBefore you apply, check one thing: is the money going into the business, or out to the parent? Details are not public yet. Not advice.\n\nWould you buy a beer stock? Tell us below.\n\nFollow @sterling.insights for stories that move money.\nSources: Business Line via TradingView, Sterling calculations",
+   "hashtags": [
+    "#carlsberg",
+    "#ipo",
+    "#ipoalert",
+    "#upcomingipo",
+    "#beer",
+    "#brewery",
+    "#consumerstocks",
+    "#stockmarketindia",
+    "#investing",
+    "#primarymarket",
+    "#sharemarket",
+    "#business",
+    "#india"
+   ],
+   "alt_text": "Carousel cover with beer bottles on a brewery line and the headline: India's No. 2 brewer is going public. Stat: $2.7 billion.",
+   "first_comment": "The reported valuation works out to about ₹24,500 crore, roughly ₹90.7 per dollar. Beer companies in India depend heavily on state excise rules. Would that stop you from investing?"
+  }
+ }
+}
