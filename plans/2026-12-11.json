@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-11",
+ "slots": {
+  "06": {
+   "kind": "post",
+   "topic": "Wall Street's worst day in weeks: S&P 500 falls 2.91% and Nasdaq 3.03% as US inflation holds at 3.7% and Nscale pauses a $45 billion Anthropic data centre over funding; Asia braces for 2%+ falls",
+   "sources": [
+    "Motley Fool",
+    "CBS News",
+    "Bloomberg",
+    "Seoul Economic Daily",
+    "Upstox"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261211-06",
+    "sector": "Global Markets",
+    "kicker": "MARKET SHOCK",
+    "headline": "Inflation stayed hot. *The AI money blinked.*",
+    "stat": "-3.03%",
+    "stat_label": "Nasdaq Composite on 10 December, its sharpest fall in weeks, closing at 23,334",
+    "source": "Motley Fool, CBS News, Bloomberg, Seoul Economic Daily, Upstox",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "All three US indices sank on Thursday. The S&P 500 lost 2.91% to 7,047, the Nasdaq 3.03% and the Dow 3.13%, a drop of about 1,587 points.",
+      "stat": "-2.91%"
+     },
+     {
+      "heading": "Blow 1: inflation",
+      "text": "November CPI showed US prices still up 3.7% from a year ago, almost double the Fed's 2% goal. It came one day after the Fed hiked rates.",
+      "stat": "3.7% CPI"
+     },
+     {
+      "heading": "Blow 2: an AI build stalls",
+      "text": "Nvidia-backed Nscale paused a West Virginia data centre meant for Anthropic, which had committed up to $45 billion there. The reason: financing is taking longer.",
+      "stat": "$45B"
+     },
+     {
+      "heading": "Why that scared investors",
+      "text": "Nscale had taken a $1 billion loan from Nvidia and expected a second $1 billion that has not arrived. Markets read it as the first crack in the 'unlimited AI spending' story.",
+      "stat": "$1B missing"
+     },
+     {
+      "heading": "Who got hit",
+      "text": "Nvidia fell 5.46%, Alphabet 3.74%, Microsoft 3.56% and SK hynix 6.85%. Chips and AI names led the slide.",
+      "stat": "NVDA -5.46%"
+     },
+     {
+      "heading": "What it means for India",
+      "text": "Nifty had already slipped 0.94% to 25,719 on Thursday, with IT down 1.85%. Futures in Japan, Korea and Taiwan point to 2%+ falls, and the dollar jumped. Expect pressure on IT stocks and the rupee today.",
+      "stat": "Nifty 25,719"
+     },
+     {
+      "heading": "What to watch",
+      "text": "Whether other AI data-centre projects struggle to raise money, and the Fed's January meeting. Higher rates plus a funding squeeze is the mix markets fear most.",
+      "stat": "Next: January"
+     }
+    ]
+   },
+   "photo_query": "stock market red numbers trading screen close up",
+   "caption": "US inflation stayed hot. Then one AI data centre ran out of money. Wall Street sank.\n\n➡️ S&P 500 -2.91%, Nasdaq -3.03%, Dow -3.13%\n➡️ November US inflation: 3.7%, nearly double the Fed's target\n➡️ Nscale paused a data centre for Anthropic worth up to $45B, citing slow financing\n➡️ Nvidia -5.46%\nFor India: Nifty fell 0.94% before this crash, and Asian futures point lower today. IT stocks and the rupee are first in line.\n\nSave this to track the AI funding story.\n\nFollow @sterling.insights for stories that move money.\nSources: Motley Fool, CBS News, Bloomberg, Seoul Economic Daily, Upstox",
+   "hashtags": [
+    "#stockmarket",
+    "#wallstreet",
+    "#nasdaq",
+    "#sp500",
+    "#nvidia",
+    "#ai",
+    "#datacenter",
+    "#inflation",
+    "#federalreserve",
+    "#nifty",
+    "#sensex",
+    "#stockmarketindia",
+    "#investing",
+    "#finance",
+    "#business"
+   ],
+   "alt_text": "Carousel cover showing a trading screen full of red numbers with the headline: Inflation stayed hot. The AI money blinked. Stat: Nasdaq minus 3.03%.",
+   "first_comment": "474 of the 500 biggest US stocks fell on Thursday. Prices actually dipped 0.1% for the month as petrol fell 8.6%, but core prices still rose. Is the AI boom running out of cash, or is this a buying dip?"
+  },
+  "09": {
+   "kind": "post",
+   "topic": "Equity mutual fund inflows crash 79% to ₹6,929 crore in November as redemptions jump 51%; large-caps bleed ₹3,521 crore while small-caps still pull ₹5,258 crore (AMFI)",
+   "sources": [
+    "AMFI via ANI",
+    "Free Press Journal",
+    "Angel One"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261211-09",
+    "sector": "Mutual Funds",
+    "kicker": "AMFI DATA",
+    "headline": "Indians just hit *pause* on equity funds.",
+    "stat": "-79%",
+    "stat_label": "fall in net equity mutual fund inflows in November 2026, to ₹6,929 crore from ₹32,994 crore in October",
+    "source": "AMFI via ANI, Free Press Journal, Angel One",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Net money into equity mutual funds fell to ₹6,929 crore in November, from ₹32,994 crore in October. That is a 79% drop in one month.",
+      "stat": "₹6,929 cr"
+     },
+     {
+      "heading": "Why: people cashed out",
+      "text": "Fresh investment fell 14.5% to ₹56,085 crore. Redemptions jumped about 51% to ₹49,156 crore. Most new money was cancelled out by withdrawals.",
+      "stat": "+51% redemptions"
+     },
+     {
+      "heading": "Second month of slowdown",
+      "text": "In September, equity funds took in ₹38,307 crore. Since then, net inflows have shrunk by about 82%.",
+      "stat": "-82% since Sept"
+     },
+     {
+      "heading": "Where money left",
+      "text": "Seven of 13 equity categories saw net outflows. Large-cap funds lost the most, ₹3,521 crore. Large and mid-cap fund inflows fell about 85%.",
+      "stat": "7 of 13"
+     },
+     {
+      "heading": "Where money still went",
+      "text": "Small-cap funds led with ₹5,258 crore, down from ₹6,408 crore. Flexi-caps took ₹3,122 crore. Precious-metal ETFs also drew more money.",
+      "stat": "₹5,258 cr"
+     },
+     {
+      "heading": "The twist",
+      "text": "Equity fund assets still rose to ₹40.95 lakh crore from ₹37.15 lakh crore, because markets went up. The whole industry saw a net outflow of ₹4,093 crore.",
+      "stat": "₹40.95L cr"
+     },
+     {
+      "heading": "What it means for you",
+      "text": "Booking profits after a rally is normal. Stopping a long-term SIP because others are leaving is the costly mistake. Check your goal, not the crowd.",
+      "stat": "Goal > crowd"
+     }
+    ]
+   },
+   "photo_query": "indian rupee notes coins on desk calculator",
+   "caption": "Indians pulled the brakes on equity mutual funds in November.\n\n➡️ Net equity inflows: ₹6,929 crore, down 79% from October\n➡️ Redemptions up about 51% to ₹49,156 crore\n➡️ Large-cap funds lost ₹3,521 crore\n➡️ Small-caps still pulled ₹5,258 crore\nThe surprise: equity fund assets still grew to ₹40.95 lakh crore because markets rose. People sold into strength.\n\nSave this and share it with the friend who just stopped their SIP.\n\nFollow @sterling.insights for stories that move money.\nSources: AMFI via ANI, Free Press Journal, Angel One",
+   "hashtags": [
+    "#mutualfunds",
+    "#amfi",
+    "#sip",
+    "#investing",
+    "#personalfinance",
+    "#stockmarketindia",
+    "#smallcap",
+    "#largecap",
+    "#wealth",
+    "#moneytips",
+    "#nifty",
+    "#india",
+    "#finance",
+    "#business"
+   ],
+   "alt_text": "Carousel cover showing rupee notes and a calculator with the headline: Indians just hit pause on equity funds. Stat: minus 79%.",
+   "first_comment": "Total mutual fund industry assets now stand at about ₹88.88 lakh crore, even with a ₹4,093 crore net outflow in November. Did you stop, cut or increase your SIP this month?"
+  },
+  "15": {
+   "kind": "post",
+   "topic": "India's battery storage boom: a record 13.8 GWh added in 9M 2026, about 118x last year; Coal India wins 975 MW solar with 2,540 MWh storage (₹8,000 crore) and Adani Green crosses 10 GWh at Khavda",
+   "sources": [
+    "Mercom India",
+    "CEA-IESA via SolarQuarter",
+    "APAC News Network",
+    "pv magazine India",
+    "PV Tech"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261211-15",
+    "sector": "Energy",
+    "kicker": "POWER SHIFT",
+    "headline": "India is learning to *store the sun.*",
+    "stat": "118x",
+    "stat_label": "India added 13.8 GWh of battery storage in Jan-Sep 2026, vs 116 MWh in the same period of 2025",
+    "source": "Mercom India, CEA-IESA via SolarQuarter, APAC News Network, pv magazine India, PV Tech",
+    "slides": [
+     {
+      "heading": "The record",
+      "text": "India installed 13.8 GWh of grid batteries in the first nine months of 2026. In the same months of 2025 it added just 116 MWh.",
+      "stat": "13.8 GWh"
+     },
+     {
+      "heading": "Why batteries, why now",
+      "text": "Solar floods the grid at noon, but demand peaks after sunset. Batteries shift cheap daytime power into the evening and keep the grid stable.",
+      "stat": "Noon → night"
+     },
+     {
+      "heading": "From almost zero",
+      "text": "Until March 2025, India had only 215.6 MWh of operational battery storage. The pipeline is now 195 projects and about 198 GWh, says a CEA-IESA report.",
+      "stat": "198 GWh pipeline"
+     },
+     {
+      "heading": "Coal India goes solar",
+      "text": "Coal India won a 975 MW solar project with 2,540 MWh of batteries at Pugal Solar Park, Rajasthan, worth about ₹8,000 crore.",
+      "stat": "₹8,000 cr"
+     },
+     {
+      "heading": "Adani's giant battery",
+      "text": "Adani Green now runs 10.14 GWh of storage at Khavda, Gujarat, up from 6.63 GWh in September. That can hold about one crore units of power.",
+      "stat": "10.14 GWh"
+     },
+     {
+      "heading": "Global money joins",
+      "text": "The World Bank's MIGA is backing $1 billion in guarantees through NaBFID to fund about 2.4 GW of solar and 2 GWh of storage.",
+      "stat": "$1B"
+     },
+     {
+      "heading": "The gap still ahead",
+      "text": "The Power Ministry projects India needs about 236 GWh of battery storage by FY32. Winners: storage developers, EPC firms and anyone who can make cells in India.",
+      "stat": "236 GWh by FY32"
+     }
+    ]
+   },
+   "photo_query": "battery energy storage containers solar farm aerial",
+   "caption": "India just learned to store the sun.\n\n➡️ Record 13.8 GWh of battery storage added in 9 months of 2026, about 118x last year\n➡️ Coal India wins 975 MW solar + 2,540 MWh batteries, about ₹8,000 crore\n➡️ Adani Green crosses 10 GWh at Khavda\n➡️ World Bank backs $1B for solar and storage\nWhy it matters: solar peaks at noon, demand peaks at night. Batteries bridge that gap, and the need could reach 236 GWh by FY32.\n\nSave this if you track energy stocks.\n\nFollow @sterling.insights for stories that move money.\nSources: Mercom India, CEA-IESA via SolarQuarter, APAC News Network, pv magazine India, PV Tech",
+   "hashtags": [
+    "#batterystorage",
+    "#bess",
+    "#energystorage",
+    "#solarenergy",
+    "#renewableenergy",
+    "#coalindia",
+    "#adanigreen",
+    "#khavda",
+    "#cleanenergy",
+    "#energytransition",
+    "#greenenergy",
+    "#india",
+    "#infrastructure",
+    "#business",
+    "#investing"
+   ],
+   "alt_text": "Carousel cover showing rows of battery storage containers next to a solar farm from above, with the headline: India is learning to store the sun. Stat: 118x.",
+   "first_comment": "In Q3 alone India added 5.7 GWh, up 29% on the previous quarter, and standalone battery projects made up 85% of it. Which Indian company wins the most from the battery boom?"
+  },
+  "19": {
+   "kind": "post",
+   "topic": "Foxconn explores AI server manufacturing in India after AI servers became 54% of its revenue; it would join HPE, Dell, Lenovo and Netweb, but GPUs (about 90% of a server's cost) are still imported",
+   "sources": [
+    "Inc42",
+    "Analytics India Magazine",
+    "Digitimes",
+    "Chip Dispatch",
+    "Business Upturn"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261211-19",
+    "sector": "Tech & Manufacturing",
+    "kicker": "BEYOND IPHONES",
+    "headline": "Foxconn wants India to build *the machines behind AI.*",
+    "stat": "54%",
+    "stat_label": "share of Foxconn's revenue from AI servers in the September quarter, now its biggest business",
+    "source": "Inc42, Analytics India Magazine, Digitimes, Chip Dispatch, Business Upturn",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "Foxconn is exploring making AI servers in India. Chairman Young Liu discussed it with officials in Delhi and Mumbai on a recent visit, reports say.",
+      "stat": "Talks, not a deal"
+     },
+     {
+      "heading": "Why Foxconn wants it",
+      "text": "AI servers were 54% of Foxconn's revenue last quarter. Liu has said AI infrastructure could reach 60-65% of revenue within 3-5 years.",
+      "stat": "60-65%"
+     },
+     {
+      "heading": "Who it builds for",
+      "text": "Foxconn says it holds about 40% of the global server market and builds AI servers for Amazon, Google, Microsoft and Nvidia.",
+      "stat": "~40% share"
+     },
+     {
+      "heading": "India's server club",
+      "text": "HPE, Dell, Lenovo and Netweb already assemble servers in India, pushed by AI demand and stricter local-sourcing rules.",
+      "stat": "4 already here"
+     },
+     {
+      "heading": "The catch",
+      "text": "GPUs make up close to 90% of an AI server's cost, a MeitY official said in March, and none are made in India. Assembly alone keeps most of the value abroad.",
+      "stat": "~90% imported"
+     },
+     {
+      "heading": "What Foxconn already has",
+      "text": "Plants in Tamil Nadu, Karnataka and Telangana, a chip venture with HCL, and talks with Tamil Nadu on a battery storage unit.",
+      "stat": "3 states"
+     },
+     {
+      "heading": "What to watch",
+      "text": "A confirmed site, and whether the government writes a separate incentive for AI servers. That decides if India moves from phones to data-centre hardware.",
+      "stat": "Site + incentive"
+     }
+    ]
+   },
+   "photo_query": "server rack data center blue lights corridor",
+   "caption": "The company that makes your iPhone wants India to build AI servers.\n\n➡️ Foxconn is exploring AI server manufacturing in India\n➡️ AI servers were 54% of its revenue last quarter\n➡️ It would join HPE, Dell, Lenovo and Netweb\n➡️ The catch: GPUs are about 90% of a server's cost, and none are made here\nIf it happens, India moves from assembling phones to building the hardware behind AI. Until a site is named, it's interest, not a plant.\n\nSave this for the next big make-in-India move.\n\nFollow @sterling.insights for stories that move money.\nSources: Inc42, Analytics India Magazine, Digitimes, Chip Dispatch, Business Upturn",
+   "hashtags": [
+    "#foxconn",
+    "#aiservers",
+    "#makeinindia",
+    "#electronicsmanufacturing",
+    "#datacenter",
+    "#ai",
+    "#semiconductors",
+    "#gpu",
+    "#manufacturing",
+    "#tamilnadu",
+    "#tech",
+    "#india",
+    "#business",
+    "#economy"
+   ],
+   "alt_text": "Carousel cover showing a data-centre corridor of server racks with blue lights, headline: Foxconn wants India to build the machines behind AI. Stat: 54%.",
+   "first_comment": "Foxconn first announced plans to make AI servers in India back in June 2024. Two years on, it's still at the talks stage. Can India build AI hardware without making its own GPUs?"
+  },
+  "23p": {
+   "kind": "post",
+   "topic": "DeepSeek weighs a ~$250 billion valuation for a Shanghai STAR Market IPO, filing by early February: nearly 3x its October value and about 250x its $1 billion revenue run-rate",
+   "sources": [
+    "Reuters via Investing.com",
+    "Quartz",
+    "South China Morning Post",
+    "TipRanks"
+   ],
+   "format": "carousel",
+   "spec": {
+    "id": "20261211-23p",
+    "sector": "AI & Startups",
+    "kicker": "AI IPO",
+    "headline": "China's cheapest AI lab wants a *$250 billion* price tag.",
+    "stat": "$250B",
+    "stat_label": "valuation DeepSeek is weighing for its planned Shanghai IPO, per Reuters sources; not yet final",
+    "source": "Reuters via Investing.com, Quartz, South China Morning Post, TipRanks",
+    "slides": [
+     {
+      "heading": "What happened",
+      "text": "DeepSeek is weighing a valuation of about $250 billion for an IPO on Shanghai's STAR Market, Reuters reports. It aims to file by around 6 February.",
+      "stat": "Filing: Feb"
+     },
+     {
+      "heading": "A fast climb",
+      "text": "In June it was valued at about $52.6 billion in its first outside round of $7.4 billion. By October it was worth over $90 billion.",
+      "stat": "$52.6B → $90B"
+     },
+     {
+      "heading": "Nearly triple in weeks",
+      "text": "The October round raised over 100 billion yuan, about $15 billion. The IPO target would be close to 3x that valuation.",
+      "stat": "~3x"
+     },
+     {
+      "heading": "The revenue question",
+      "text": "Founder Liang Wenfeng told investors in September revenue was running at about $1 billion a year. $250 billion would be roughly 250x that.",
+      "stat": "~250x revenue"
+     },
+     {
+      "heading": "Who's behind it",
+      "text": "Tencent and battery giant CATL were among the biggest October investors. The company is backed by both state and private money.",
+      "stat": "Tencent + CATL"
+     },
+     {
+      "heading": "Why China is rushing",
+      "text": "Regulators are expected to fast-track the review, putting a debut around mid-2027. Proceeds would go to research, infrastructure and hiring.",
+      "stat": "Mid-2027"
+     },
+     {
+      "heading": "The India angle",
+      "text": "China is turning its AI labs into public champions. India's AI builders are still arguing for home-grown models to keep the value here. The gap in scale is the story.",
+      "stat": "Watch the gap"
+     }
+    ]
+   },
+   "photo_query": "shanghai skyline night pudong lights",
+   "caption": "China's famously cheap AI lab wants an expensive price tag.\n\n➡️ DeepSeek is weighing a ~$250 billion Shanghai IPO valuation\n➡️ Filing targeted by early February, debut around mid-2027\n➡️ Valued at about $52.6B in June and over $90B in October\n➡️ Revenue run-rate: about $1 billion, so roughly 250x\nNothing is final yet. But if it lists near $250B, it becomes one of China's most valuable companies and a benchmark for every AI lab, including India's.\n\nSave this for the AI IPO wave.\n\nFollow @sterling.insights for stories that move money.\nSources: Reuters via Investing.com, Quartz, South China Morning Post, TipRanks",
+   "hashtags": [
+    "#deepseek",
+    "#ai",
+    "#ipo",
+    "#artificialintelligence",
+    "#china",
+    "#shanghai",
+    "#startups",
+    "#valuation",
+    "#tencent",
+    "#techstocks",
+    "#venturecapital",
+    "#investing",
+    "#finance",
+    "#business"
+   ],
+   "alt_text": "Carousel cover showing the Shanghai skyline lit up at night with the headline: China's cheapest AI lab wants a $250 billion price tag. Stat: $250B.",
+   "first_comment": "DeepSeek didn't respond to Reuters, and sources say both the timing and the valuation could still change. Would you buy an AI stock at 250x revenue?"
+  }
+ }
+}
