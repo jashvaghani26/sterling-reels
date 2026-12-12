@@ -37,7 +37,7 @@ Research for depth: up to 22 searches and 14 page reads for the whole day. Prefe
    - POST slots: format (single or carousel), the render_v3 spec (no `photo`), a `photo_query` (concrete, visual, no people or logos), caption, hashtags (12–15), alt_text.
    - Every slot also needs `first_comment` (≤280 chars: one extra fact + a question).
    - Make every `visual_query` a precise, filmable stock shot ("aerial solar farm desert", "stock ticker screen close up") so the executor's first Adobe search hits.
-   - REEL slots: follow the CINEMATIC DOCUMENTARY format above (6–8 lines, under 30 s). Give each footage line a `visual_query` (3–6 words describing the shot) in place of `media`. Add the caption, hashtags (12–15) and `seed`.
+   - REEL slots: follow the HYBRID reel format above (9–12 lines, 20–30 s). Give each footage line a `visual_query` (3–6 words describing the shot) in place of `media`. Add the caption, hashtags (12–15) and `seed`.
 5. Commit `plans/<YYYY-MM-DD>.json` to `jashvaghani26/sterling-reels` (branch main) with `GITHUB_COMMIT_MULTIPLE_FILES`. Reply with 1 line.
 
 ## File shape
