@@ -18,15 +18,17 @@ Mix for the day: 3 news stories (today's biggest) plus 2 evergreen deep explaine
 Research for depth: up to 22 searches and 14 page reads for the whole day. Prefer primary sources (RBI/SEBI/NSE filings, company releases, government data) plus 1 quality analysis piece per story.
 **Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
 
-## Reel format (PAUSED, kept for later): CINEMATIC DOCUMENTARY (`"engine":"doc"`)
-- 6–8 lines, total UNDER 30 s. Each `say` is ≤12 words, punchy present tense ("1946. Gujarat's farmers go to war over milk.").
-- Line 1 = the hook. No intro cards. Last line = `{"type":"end","text":"Sterling.","sub":"Stories that move money","say":"Follow Sterling."}`.
-- Line types:
-  - `shot`: `text` = ONE serif title word or short phrase ending with a period ("Kaira.", "Strike.", "No. 1"), `sub` = small-caps kicker ("Gujarat · 1946"), plus `visual_query`.
-  - `figure`: `value` (+ `prefix`/`suffix`, or a plain year) + `sub`, plus `visual_query`.
-  - `quote`: an italic line, optional `visual_query`.
-- `gold`: 1–2 exact phrases from `say` to highlight in the captions (the key number or name).
-- Every footage line uses a DIFFERENT, literal, cinematic shot (`visual_query` like "indian farmer ploughing field wide"). Never reuse a clip.
+## Reel format: HYBRID (user-approved; always use it, `"engine":"story"`)
+A mix of fast-caption footage, motion graphics, phone-UI moments and data. Total 20–30 s: 9–12 lines, each `say` ≤10 words, punchy present tense.
+Line types (each needs a `say`):
+- `kinetic`: `text:"Phrase/Phrase/Phrase"`. Big words replace each other on the beat. Use it for the HOOK (line 1) and the CTA (last line `"Follow/Sterling."`).
+- `cap`: fast-caption footage, `text:"small lead-in|BIG"` + `visual_query`. Use 4–5 of these; they carry the facts.
+- `word`: one giant word (1–8 letters) over literal footage + `visual_query` (1–2 per reel).
+- `chip`: a phone-UI moment: purple chat or notification bubble `text` + `pills:[2–3 short pills]` (1 per reel, e.g. "Breaking: RBI hikes 25 bps" + ["EMI ↑", "Dec 4", "5.75%"]).
+- `stat`: a number counting up in glowing rings: `value`, `prefix`/`suffix`, `sub` (1 per reel, a checked number).
+- `echo`: a surreal glowing grid of the footage with 1–2 words + `visual_query` (optional, max 1).
+- `title`: a black card with one short sentence for the turn ("Then India skipped a step.").
+Rules: vary the types (never 3 of the same in a row); every footage line uses a DIFFERENT literal shot (`visual_query` must show the exact object, e.g. "indian rupee notes close up"); no abstract textures.
 
 ## Steps
 1. Read `log.json`: no topic may repeat anything from the last 30 entries.
