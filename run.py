@@ -64,6 +64,9 @@ def reel_submit(date, key, media, slot_override=None):
     for i, l in enumerate(s['lines']):
         l = dict(l); url = media.get(i) or media.get(str(i)) or l.get('media')
         l.pop('visual_query', None); l.pop('asset', None)
+        if s.get('engine') == 'edit':  # editorial engine: photos become B&W cut-outs; 'q:<query>' = auto public-domain search
+            if url: l['img'] = url
+            l.pop('img_query', None); lines.append(l); continue
         if l.get('type') in ('shot', 'figure', 'quote', 'chapter', 'end'):
             if url: l['media'] = url  # doc engine centres text on dark bg when no footage
         elif l.get('type') in ('word', 'cap', 'echo'):

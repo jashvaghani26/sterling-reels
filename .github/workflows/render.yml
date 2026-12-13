@@ -15,6 +15,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.u2net
+            ~/.rembg
+          key: rembg-u2net-v1
       - run: pip install -q -r requirements.txt && npm i -g hyperframes@0.9.106 && hyperframes telemetry disable || true
       - name: Render (HyperFrames first, built-in engine as fallback)
         env: { HF_BIN: hyperframes }
@@ -23,7 +29,9 @@ jobs:
           for f in specs/*.json; do
             id=$(basename "$f" .json)
             [ -f "reels/$id.mp4" ] && continue
-            if grep -q '"engine": "doc"' "$f"; then
+            if grep -q '"engine": "edit"' "$f"; then
+              python hf_edit.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 || echo "FAILED $id" >> "logs/$id.txt"
+            elif grep -q '"engine": "doc"' "$f"; then
               python hf_doc.py "$f" "reels/$id.mp4" > "logs/$id.txt" 2>&1 \
                 || { echo "doc render failed, using fallback" >> "logs/$id.txt"; python reel2.py "$f" "reels/$id.mp4" >> "logs/$id.txt" 2>&1; } \
                 || echo "FAILED $id" >> "logs/$id.txt"

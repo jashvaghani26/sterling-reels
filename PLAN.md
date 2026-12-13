@@ -18,17 +18,27 @@ Mix for the day: 3 news stories (today's biggest) plus 2 evergreen deep explaine
 Research for depth: up to 22 searches and 14 page reads for the whole day. Prefer primary sources (RBI/SEBI/NSE filings, company releases, government data) plus 1 quality analysis piece per story.
 **Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
 
-## Reel format: HYBRID (user-approved; always use it, `"engine":"story"`)
-A mix of fast-caption footage, motion graphics, phone-UI moments and data. Total 20–30 s: 9–12 lines, each `say` ≤10 words, punchy present tense.
-Line types (each needs a `say`):
-- `kinetic`: `text:"Phrase/Phrase/Phrase"`. Big words replace each other on the beat. Use it for the HOOK (line 1) and the CTA (last line `"Follow/Sterling."`).
-- `cap`: fast-caption footage, `text:"small lead-in|BIG"` + `visual_query`. Use 4–5 of these; they carry the facts.
-- `word`: one giant word (1–8 letters) over literal footage + `visual_query` (1–2 per reel).
-- `chip`: a phone-UI moment: purple chat or notification bubble `text` + `pills:[2–3 short pills]` (1 per reel, e.g. "Breaking: RBI hikes 25 bps" + ["EMI ↑", "Dec 4", "5.75%"]).
-- `stat`: a number counting up in glowing rings: `value`, `prefix`/`suffix`, `sub` (1 per reel, a checked number).
-- `echo`: a surreal glowing grid of the footage with 1–2 words + `visual_query` (optional, max 1).
-- `title`: a black card with one short sentence for the turn ("Then India skipped a step.").
-Rules: vary the types (never 3 of the same in a row); every footage line uses a DIFFERENT literal shot (`visual_query` must show the exact object, e.g. "indian rupee notes close up"); no abstract textures.
+## Reel format: EDIT (user-approved 13 Dec 2026; the ONLY reel style, `"engine":"edit"`)
+Editorial poster motion: light paper background, a green circle/block, black-and-white CUT-OUT photos, giant words sliding sideways; the second half turns black. Very fast: every scene lasts exactly as long as its voice line (voice is sped up to match, ~1.2-1.8 s per scene). Total 15-25 s: 10-14 lines, each `say` 3-8 words, punchy, present tense. Every line needs a `say`.
+Scene types (fields in brackets):
+- `cover` (line 1, the hook): big 2-word label `big:"GOLD|RUSH"`, `side:"tiny|3-line|blurb"`, `label:"VOL. 07|DEC 2026"`, `img`.
+- `slab`: green block + cut-out + giant sliding black word (`word`, 1 word), `img`.
+- `quote`: white small+big text on the green block, outline sliding word (`small`,`big`,`word`), `img`.
+- `pedestal`: white page, black pillar with a tiny cut-out on top, `small` + `big` (the turn: "it's about / trust in a crisis"), `img`.
+- `pill`: outlined pill `label` + big green circle + big cut-out + `side`, `img`.
+- `or`: green dot + "light **bold**" line `big:"or|bullish"` + circle + cut-out + `side`, `img`.
+- `number`: count-up figure in a green circle: `value`,`prefix`,`suffix`, `small` (what it is), `big` (comparison). Use 1-2 for checked numbers.
+- `dark`: black page, badge `label`, `small` + `big` centred, cut-out below, `img`.
+- `marquee`: black, two rows of a giant sliding word (`word`), cut-out drifting across, optional `small`, `img`.
+- `end` (last line, CTA): black, cut-out left, `small:"follow for the"`, `big:"full story"`, `word:"sterling"`, `img`.
+Order: cover → 3-5 light scenes (slab/quote/number/pedestal/pill/or) → 3-5 dark scenes (dark/marquee) → end. Never the same type twice in a row.
+
+### Images: MORE and MORE CREATIVE (user request)
+Every scene except `number` gets an image, and every image must be DIFFERENT. Pick creative, striking, editorial subjects that cut out cleanly: classical marble/bronze statues and busts, sculptures, vintage objects (old telephones, typewriters, cameras, radios, cash registers), coins, gold, banknotes close-up, animals (bull, bear, eagle, lion), astronaut/spacesuit, chess pieces, hourglass, globe, light bulb, rockets, ships, oil barrels, chips/circuit boards, cars, tools, a person shown from behind or as a silhouette. Prefer ONE clear subject on a plain or studio background (it is cut out automatically and turned black and white). Metaphor over literal: a bull statue for a rally, an hourglass for a deadline, a chess king for a takeover.
+Sources (free only, in this order):
+1. Adobe Stock free photos: adobe_mandatory_init, then asset_search (StockAsset, {pricing:"free", contentType:"Photo"}, limit 4); prefer results that say isolated / studio / plain background; asset_license_and_download_stock (size "1080") and pass the URL as `img`.
+2. If Adobe finds nothing good: put `img:"q:<3-5 word query>"` and the renderer searches public-domain/CC0 images (Openverse, Wikimedia Commons) automatically.
+Never use photos of real, identifiable public figures, brand logos, or random copyrighted images from the web.
 
 ## Steps
 1. Read `log.json`: no topic may repeat anything from the last 30 entries.
@@ -39,7 +49,7 @@ Rules: vary the types (never 3 of the same in a row); every footage line uses a 
    - POST slots: format (single or carousel), the render_v3 spec (no `photo`), a `photo_query` (concrete, visual, no people or logos), caption, hashtags (12–15), alt_text.
    - Every slot also needs `first_comment` (≤280 chars: one extra fact + a question).
    - Make every `visual_query` a precise, filmable stock shot ("aerial solar farm desert", "stock ticker screen close up") so the executor's first Adobe search hits.
-   - REEL slots: follow the HYBRID reel format above (9–12 lines, 20–30 s). Give each footage line a `visual_query` (3–6 words describing the shot) in place of `media`. Add the caption, hashtags (12–15) and `seed`.
+   - REEL slots: follow the EDIT reel format above. Add the caption, hashtags (12–15) and `seed`.
 5. Commit `plans/<YYYY-MM-DD>.json` to `jashvaghani26/sterling-reels` (branch main) with `GITHUB_COMMIT_MULTIPLE_FILES`. Reply with 1 line.
 
 ## File shape
