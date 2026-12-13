@@ -19,7 +19,7 @@ Research for depth: up to 22 searches and 14 page reads for the whole day. Prefe
 **Self-check before committing:** for each slot, ask "would a finance-savvy 25-year-old learn 2+ new things?" If not, rewrite it. Delete filler lines ("Prices are rising", "Watch the tone").
 
 ## Reel format: EDIT (user-approved 13 Dec 2026; the ONLY reel style, `"engine":"edit"`)
-Editorial poster motion: light paper background, a green circle/block, black-and-white CUT-OUT photos, giant words sliding sideways; the second half turns black. Very fast: every scene lasts exactly as long as its voice line (voice is sped up to match, ~1.2-1.8 s per scene). Total 15-25 s: 10-14 lines, each `say` 3-8 words, punchy, present tense. Every line needs a `say`.
+Editorial poster motion: light paper background, a green circle/block, black-and-white CUT-OUT photos, giant words sliding sideways; the second half turns black. Every scene lasts exactly as long as its voice line. VOICE: the Sterling narrator (deep, serious, calm documentary voice cloned from the user's reference; automatic). Write like that narrator: short declarative sentences, facts and numbers, quiet tension ("They were wrong." "Nobody saw it coming."). Total 20-35 s: 10-12 lines, each `say` 4-10 words. Write numbers as words when spoken ("twenty five thousand", "two thousand nineteen"). Every line needs a `say`.
 Scene types (fields in brackets):
 - `cover` (line 1, the hook): big 2-word label `big:"GOLD|RUSH"`, `side:"tiny|3-line|blurb"`, `label:"VOL. 07|DEC 2026"`, `img`.
 - `slab`: green block + cut-out + giant sliding black word (`word`, 1 word), `img`.

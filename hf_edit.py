@@ -166,29 +166,42 @@ def scene(i, l, st, d, img):
     return f'<div class="sc {cls} clip" id="s{i}" data-start="{st}" data-duration="{d}">{HDR}{h}</div>', ';'.join(x for x in a if x) + ';'
 
 def audio(T, cuts, out, seed=7):
+    """Dark, serious bed like the reference: deep 808 sub pulses (~129 bpm, B minor), low drone, faint ticks, sub boom on each cut."""
     sr = 44100; n = int(sr * T); s = np.zeros(n); r = np.random.default_rng(seed)
     def add(at, x, g=1):
         a0 = int(at * sr); e = min(n, a0 + len(x))
         if 0 <= a0 < n: s[a0:e] += x[:e - a0] * g
-    t = lambda d_: np.arange(int(d_ * sr)) / sr; b = 60 / 126
-    notes = [[55, 55, 49, 49, 41.2, 41.2, 49, 49], [49, 49, 41.2, 41.2, 55, 55, 61.7, 61.7]][seed % 2]
+    t = lambda d_: np.arange(int(d_ * sr)) / sr; b = 60 / 129
+    roots = [[61.7, 61.7, 58.3, 55.0], [61.7, 55.0, 58.3, 61.7]][seed % 2]  # B1, A#1, A1
+    def sub(f, d_):
+        x = t(d_); return np.tanh(1.6 * np.sin(2 * np.pi * (f + 40 * np.exp(-x * 25)) * x)) * np.exp(-x * 2.2)
     for k in range(int(T / b) + 1):
-        x = t(.45); add(k * b, np.sin(2 * np.pi * (45 + 120 * np.exp(-x * 30)) * x) * np.exp(-x * 7), .75)
-        for off, g in ((b / 2, .12), (b / 4, .05), (3 * b / 4, .05)):
-            x = t(.06); add(k * b + off, np.diff(np.r_[0, r.standard_normal(len(x))]) * np.exp(-x * 60), g)
-        if k % 2: x = t(.2); add(k * b, r.standard_normal(len(x)) * np.exp(-x * 22), .22)
-        x = t(b * .9); add(k * b, np.tanh(2 * np.sin(2 * np.pi * notes[(k // 2) % 8] * x)) * np.exp(-x * 3), .18)
+        f = roots[(k // 8) % 4]
+        if k % 4 in (0, 3) or (k % 8 == 6): add(k * b, sub(f, b * 1.8), .55)
+        x = t(.03); add(k * b + b / 2, np.diff(np.r_[0, r.standard_normal(len(x))]) * np.exp(-x * 90), .025)
+    x = np.arange(n) / sr  # low drone pad (B + F#), slow swell
+    s += (np.sin(2 * np.pi * 123.5 * x) + .6 * np.sin(2 * np.pi * 185 * x) + .4 * np.sin(2 * np.pi * 61.7 * x)) * (.05 + .03 * np.sin(2 * np.pi * x / 7))
     for c in cuts[1:]:
-        x = t(.4); add(c - .2, np.convolve(r.standard_normal(len(x)), np.ones(14) / 14, 'same') * np.exp(-((x - .2) / .09) ** 2), .5)
-    s = s / max(1e-6, np.max(np.abs(s))) * .9
+        x = t(1.2); add(c, np.sin(2 * np.pi * (38 + 60 * np.exp(-x * 18)) * x) * np.exp(-x * 3), .5)
+        x = t(.5); add(c - .35, np.convolve(r.standard_normal(len(x)), np.ones(40) / 40, 'same') * (x / .5) ** 2, .25)
+    s = np.convolve(s, np.ones(3) / 3, 'same'); s = s / max(1e-6, np.max(np.abs(s))) * .9
     with wave.open(out, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((s * 32767).astype(np.int16).tobytes())
 
 def build(spec, out_mp4, wd=None):
     wd = wd or tempfile.mkdtemp(); os.makedirs(f'{wd}/a', exist_ok=True); L = spec['lines']; vf = []
-    for i, l in enumerate(L):  # voice at the same fast pace as the cuts
-        p = f'{wd}/a/v{i}.wav'; l['vd'] = tts(l['say'], p, speed=1.3) if l.get('say') else 0
-        l['dur'] = round(max(l.get('min', 1.15), l['vd'] + 0.1), 3); vf.append(p)
+    here = os.path.dirname(os.path.abspath(__file__)); cb = os.environ.get('CB_PY')
+    if cb and os.path.exists(f'{here}/ref_voice.ogg'):  # the Sterling narrator voice (cloned from the user's reference clip)
+        jobs = [[l['say'], f'{wd}/a/cb{i}.wav'] for i, l in enumerate(L) if l.get('say') and not os.path.exists(f'{wd}/a/cb{i}.wav')]
+        json.dump(jobs, open(f'{wd}/a/jobs.json', 'w'))
+        r = subprocess.run(f'"{cb}" "{here}/voice_cb.py" "{wd}/a/jobs.json"', shell=True, capture_output=True, text=True); print(r.stdout[-1500:], r.stderr[-800:])
+    for i, l in enumerate(L):
+        p = f'{wd}/a/v{i}.wav'; c = f'{wd}/a/cb{i}.wav'
+        if l.get('say') and os.path.exists(c):
+            sh(f'ffmpeg -y -i "{c}" -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=0.93" -ar 44100 -ac 1 "{p}"')
+            from reel import dur; l['vd'] = dur(p)
+        else: l['vd'] = tts(l['say'], p, speed=1.25) if l.get('say') else 0
+        l['dur'] = round(max(l.get('min', 1.15), l['vd'] + 0.15), 3); vf.append(p)
     L[-1]['dur'] = round(L[-1]['dur'] + 0.5, 3)
     T = round(sum(l['dur'] for l in L), 3); cuts = np.cumsum([0] + [l['dur'] for l in L])[:-1].tolist()
     ins = ''.join(f'-i "{v}" ' for v, l in zip(vf, L) if l['vd']); fl, k = [], 0
@@ -197,7 +210,7 @@ def build(spec, out_mp4, wd=None):
     sh(f'ffmpeg -y {ins} -filter_complex "{";".join(fl)};{"".join(f"[a{j}]" for j in range(k))}amix=inputs={k}:normalize=0[o]" -map "[o]" -t {T} -ar 44100 "{wd}/a/voice.wav"')
     audio(T, cuts, f'{wd}/a/music.wav', spec.get('seed', 7))
     sh(f'ffmpeg -y -i "{wd}/a/voice.wav" -i "{wd}/a/music.wav" -filter_complex '
-       f'"[0]asplit[v1][v2];[1]volume=0.42[m];[m][v1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[d];[d][v2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[o]" '
+       f'"[0]asplit[v1][v2];[1]volume=0.5[m];[m][v1]sidechaincompress=threshold=0.04:ratio=4:attack=20:release=300[d];[d][v2]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[o]" '
        f'-map "[o]" -t {T} -ar 44100 "{wd}/mix.wav"')
     S, A = [], []
     for i, l in enumerate(L):
