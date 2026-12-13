@@ -198,7 +198,7 @@ def build(spec, out_mp4, wd=None):
     for i, l in enumerate(L):
         p = f'{wd}/a/v{i}.wav'; c = f'{wd}/a/cb{i}.wav'
         if l.get('say') and os.path.exists(c):
-            sh(f'ffmpeg -y -i "{c}" -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=0.93" -ar 44100 -ac 1 "{p}"')
+            sh(f'ffmpeg -y -i "{c}" -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=1.04" -ar 44100 -ac 1 "{p}"')
             from reel import dur; l['vd'] = dur(p)
         else: l['vd'] = tts(l['say'], p, speed=1.25) if l.get('say') else 0
         l['dur'] = round(max(l.get('min', 1.15), l['vd'] + 0.15), 3); vf.append(p)
