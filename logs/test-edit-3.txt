@@ -1,0 +1,28 @@
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmpar7lwb4g/a/cb0.wav 2.4
+ok /tmp/tmpar7lwb4g/a/cb1.wav 2.76
+ok /tmp/tmpar7lwb4g/a/cb2.wav 4.12
+ok /tmp/tmpar7lwb4g/a/cb3.wav 2.24
+ok /tmp/tmpar7lwb4g/a/cb4.wav 2.68
+ok /tmp/tmpar7lwb4g/a/cb5.wav 3.36
+ok /tmp/tmpar7lwb4g/a/cb6.wav 3.36
+ok /tmp/tmpar7lwb4g/a/cb7.wav 1.92
+ok /tmp/tmpar7lwb4g/a/cb8.wav 2.48
+ 3<01:16, 12.66it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:15, 12.65it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:16, 12.54it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:16, 12.58it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:15, 12.58it/s]
+Sampling:   5%|▍         | 48/1000 [00:03<01:15, 12.59it/s]
+Sampling:   5%|▌         | 50/1000 [00:03<01:15, 12.59it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:15, 12.58it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:15, 12.57it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:15, 12.49it/s]
+Sampling:   6%|▌         | 58/1000 [00:04<01:15, 12.51it/s]
+Sampling:   6%|▌         | 60/1000 [00:04<01:15, 12.51it/s]
+Sampling:   6%|▌         | 62/1000 [00:04<01:14, 12.52it/s]
+Sampling:   6%|▌         | 62/1000 [00:04<01:14, 12.59it/s]
+
+image https://live.staticflickr.com/8869/27692473774_72c51ed8e7_b.jpg
+image https://live.staticflickr.com/6075/6040358558_2ee55f2577_b.jpg
+('reels/test-edit-3.mp4', 24.187)
