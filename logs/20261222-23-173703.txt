@@ -1,0 +1,30 @@
+[0;93m2026-12-22 17:45:27.544089098 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmp4vammix8/a/cb0.wav 3.64
+ok /tmp/tmp4vammix8/a/cb1.wav 3.8
+ok /tmp/tmp4vammix8/a/cb2.wav 3.4
+ok /tmp/tmp4vammix8/a/cb3.wav 3.04
+ok /tmp/tmp4vammix8/a/cb4.wav 5.28
+ok /tmp/tmp4vammix8/a/cb5.wav 3.04
+ok /tmp/tmp4vammix8/a/cb6.wav 3.72
+ok /tmp/tmp4vammix8/a/cb7.wav 3.08
+ok /tmp/tmp4vammix8/a/cb8.wav 3.96
+ok /tmp/tmp4vammix8/a/cb9.wav 3.88
+ok /tmp/tmp4vammix8/a/cb10.wav 3.72
+ 6<01:25, 10.93it/s]
+Sampling:   7%|▋         | 70/1000 [00:06<01:25, 10.93it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:25, 10.91it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:24, 10.92it/s]
+Sampling:   8%|▊         | 76/1000 [00:06<01:25, 10.80it/s]
+Sampling:   8%|▊         | 78/1000 [00:07<01:25, 10.82it/s]
+Sampling:   8%|▊         | 80/1000 [00:07<01:24, 10.84it/s]
+Sampling:   8%|▊         | 82/1000 [00:07<01:24, 10.86it/s]
+Sampling:   8%|▊         | 84/1000 [00:07<01:24, 10.87it/s]
+Sampling:   9%|▊         | 86/1000 [00:07<01:24, 10.86it/s]
+Sampling:   9%|▉         | 88/1000 [00:08<01:24, 10.78it/s]
+Sampling:   9%|▉         | 90/1000 [00:08<01:23, 10.83it/s]
+Sampling:   9%|▉         | 92/1000 [00:08<01:23, 10.87it/s]
+Sampling:   9%|▉         | 93/1000 [00:08<01:22, 10.95it/s]
+
+image https://live.staticflickr.com/8015/7636321808_85ee0252cd_b.jpg
+('reels/20261222-23-173703.mp4', 35.88)
