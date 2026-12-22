@@ -1,0 +1,34 @@
+[0;93m2026-12-22 05:49:41.593705551 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmpwb_1xw7k/a/cb0.wav 3.64
+ok /tmp/tmpwb_1xw7k/a/cb1.wav 3.8
+ok /tmp/tmpwb_1xw7k/a/cb2.wav 4.36
+ok /tmp/tmpwb_1xw7k/a/cb3.wav 3.76
+ok /tmp/tmpwb_1xw7k/a/cb4.wav 2.96
+ok /tmp/tmpwb_1xw7k/a/cb5.wav 3.2
+ok /tmp/tmpwb_1xw7k/a/cb6.wav 3.4
+ok /tmp/tmpwb_1xw7k/a/cb7.wav 3.68
+ok /tmp/tmpwb_1xw7k/a/cb8.wav 4.4
+ok /tmp/tmpwb_1xw7k/a/cb9.wav 3.6
+ok /tmp/tmpwb_1xw7k/a/cb10.wav 2.4
+ 8<02:52,  5.52it/s]
+Sampling:   5%|▍         | 49/1000 [00:08<02:52,  5.50it/s]
+Sampling:   5%|▌         | 50/1000 [00:09<02:51,  5.53it/s]
+Sampling:   5%|▌         | 51/1000 [00:09<02:50,  5.55it/s]
+Sampling:   5%|▌         | 52/1000 [00:09<02:50,  5.56it/s]
+Sampling:   5%|▌         | 53/1000 [00:09<02:50,  5.56it/s]
+Sampling:   5%|▌         | 54/1000 [00:09<02:50,  5.55it/s]
+Sampling:   6%|▌         | 55/1000 [00:09<02:51,  5.52it/s]
+Sampling:   6%|▌         | 56/1000 [00:10<02:48,  5.59it/s]
+Sampling:   6%|▌         | 57/1000 [00:10<02:47,  5.64it/s]
+Sampling:   6%|▌         | 58/1000 [00:10<02:46,  5.67it/s]
+Sampling:   6%|▌         | 59/1000 [00:10<02:45,  5.69it/s]
+Sampling:   6%|▌         | 60/1000 [00:10<02:46,  5.66it/s]
+Sampling:   6%|▌         | 60/1000 [00:10<02:49,  5.54it/s]
+
+image https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvam9iNjY4LTA1MC14LmpwZw.jpg
+image https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvc2sxODItaW1hZ2Uta3d5bnBjdTkuanBn.jpg
+image https://upload.wikimedia.org/wikipedia/commons/f/f8/Bald_Eagle_flying.jpg
+image failed https://upload.wikimedia.org/wikipedia/commons/f/f8/Bald_Eagle_flying.jpg cannot identify image file '/tmp/tmpwb_1xw7k/a/k9.png.src'
+image https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvam9iNjc5LTE2NC14LmpwZw.jpg
+('reels/20261222-11-053824.mp4', 34.55)
