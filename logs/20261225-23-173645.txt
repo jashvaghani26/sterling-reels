@@ -1,0 +1,28 @@
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmppm53q30b/a/cb0.wav 3.04
+ok /tmp/tmppm53q30b/a/cb1.wav 3.56
+ok /tmp/tmppm53q30b/a/cb2.wav 3.0
+ok /tmp/tmppm53q30b/a/cb3.wav 3.96
+ok /tmp/tmppm53q30b/a/cb4.wav 4.68
+ok /tmp/tmppm53q30b/a/cb5.wav 4.12
+ok /tmp/tmppm53q30b/a/cb6.wav 3.0
+ok /tmp/tmppm53q30b/a/cb7.wav 4.6
+ok /tmp/tmppm53q30b/a/cb8.wav 4.04
+ok /tmp/tmppm53q30b/a/cb9.wav 4.96
+ok /tmp/tmppm53q30b/a/cb10.wav 2.0
+ 2<01:16, 12.67it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:16, 12.72it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:16, 12.69it/s]
+Sampling:   3%|▎         | 32/1000 [00:02<01:16, 12.58it/s]
+Sampling:   3%|▎         | 34/1000 [00:02<01:16, 12.59it/s]
+Sampling:   4%|▎         | 36/1000 [00:02<01:16, 12.59it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:16, 12.55it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:17, 12.36it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:18, 12.22it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:19, 11.98it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:19, 12.00it/s]
+Sampling:   5%|▍         | 48/1000 [00:03<01:18, 12.16it/s]
+Sampling:   5%|▌         | 50/1000 [00:03<01:17, 12.26it/s]
+Sampling:   5%|▌         | 51/1000 [00:04<01:15, 12.50it/s]
+
+('reels/20261225-23-173645.mp4', 35.904)
