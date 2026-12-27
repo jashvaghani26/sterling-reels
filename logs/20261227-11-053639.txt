@@ -1,0 +1,28 @@
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmpfni8emoq/a/cb0.wav 3.0
+ok /tmp/tmpfni8emoq/a/cb1.wav 5.0
+ok /tmp/tmpfni8emoq/a/cb2.wav 4.44
+ok /tmp/tmpfni8emoq/a/cb3.wav 4.52
+ok /tmp/tmpfni8emoq/a/cb4.wav 3.56
+ok /tmp/tmpfni8emoq/a/cb5.wav 3.52
+ok /tmp/tmpfni8emoq/a/cb6.wav 3.16
+ok /tmp/tmpfni8emoq/a/cb7.wav 4.36
+ok /tmp/tmpfni8emoq/a/cb8.wav 3.32
+ok /tmp/tmpfni8emoq/a/cb9.wav 3.48
+ok /tmp/tmpfni8emoq/a/cb10.wav 3.44
+ 4<01:16, 12.22it/s]
+Sampling:   6%|▋         | 64/1000 [00:05<01:16, 12.23it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:16, 12.23it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:16, 12.23it/s]
+Sampling:   7%|▋         | 70/1000 [00:05<01:17, 12.06it/s]
+Sampling:   7%|▋         | 72/1000 [00:05<01:16, 12.07it/s]
+Sampling:   7%|▋         | 74/1000 [00:05<01:16, 12.08it/s]
+Sampling:   8%|▊         | 76/1000 [00:06<01:16, 12.09it/s]
+Sampling:   8%|▊         | 78/1000 [00:06<01:16, 12.11it/s]
+Sampling:   8%|▊         | 80/1000 [00:06<01:15, 12.13it/s]
+Sampling:   8%|▊         | 82/1000 [00:06<01:15, 12.13it/s]
+Sampling:   8%|▊         | 84/1000 [00:06<01:17, 11.79it/s]
+Sampling:   9%|▊         | 86/1000 [00:06<01:16, 11.88it/s]
+Sampling:   9%|▊         | 86/1000 [00:06<01:14, 12.30it/s]
+
+('reels/20261227-11-053639.mp4', 36.977)
