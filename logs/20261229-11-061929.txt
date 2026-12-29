@@ -1,0 +1,31 @@
+[0;93m2026-12-29 06:40:51.339633353 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmpznnvq8_a/a/cb0.wav 3.6
+ok /tmp/tmpznnvq8_a/a/cb1.wav 4.88
+ok /tmp/tmpznnvq8_a/a/cb2.wav 3.32
+ok /tmp/tmpznnvq8_a/a/cb3.wav 3.76
+ok /tmp/tmpznnvq8_a/a/cb4.wav 4.08
+ok /tmp/tmpznnvq8_a/a/cb5.wav 3.08
+ok /tmp/tmpznnvq8_a/a/cb6.wav 4.44
+ok /tmp/tmpznnvq8_a/a/cb7.wav 4.28
+ok /tmp/tmpznnvq8_a/a/cb8.wav 3.52
+ok /tmp/tmpznnvq8_a/a/cb9.wav 3.6
+ok /tmp/tmpznnvq8_a/a/cb10.wav 2.56
+ 1<03:26,  4.60it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:24,  4.64it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:22,  4.68it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:20,  4.72it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:19,  4.72it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:19,  4.74it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:20,  4.69it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:19,  4.71it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:19,  4.72it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:18,  4.74it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:17,  4.75it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:20,  4.67it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:20,  4.67it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:20,  4.68it/s]
+
+image https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chess_Piece%2C_King_MET_40.170.151%282%29.jpg/1920px-Chess_Piece%2C_King_MET_40.170.151%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bighorn_Sheep_Horns_%286878086206%29.jpg/1920px-Bighorn_Sheep_Horns_%286878086206%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+('reels/20261229-11-061929.mp4', 36.505)
