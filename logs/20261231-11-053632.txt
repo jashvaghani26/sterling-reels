@@ -1,0 +1,33 @@
+[0;93m2026-12-31 05:46:09.265670384 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+loaded PerthNet (Implicit) at step 250,000
+ok /tmp/tmpfy5mk3q2/a/cb0.wav 5.0
+ok /tmp/tmpfy5mk3q2/a/cb1.wav 2.8
+ok /tmp/tmpfy5mk3q2/a/cb2.wav 3.24
+ok /tmp/tmpfy5mk3q2/a/cb3.wav 4.32
+ok /tmp/tmpfy5mk3q2/a/cb4.wav 3.36
+ok /tmp/tmpfy5mk3q2/a/cb5.wav 3.16
+ok /tmp/tmpfy5mk3q2/a/cb6.wav 4.2
+ok /tmp/tmpfy5mk3q2/a/cb7.wav 5.52
+ok /tmp/tmpfy5mk3q2/a/cb8.wav 3.72
+ok /tmp/tmpfy5mk3q2/a/cb9.wav 3.72
+ok /tmp/tmpfy5mk3q2/a/cb10.wav 2.68
+ 8<02:28,  6.37it/s]
+Sampling:   6%|▌         | 56/1000 [00:08<02:28,  6.36it/s]
+Sampling:   6%|▌         | 57/1000 [00:09<02:28,  6.35it/s]
+Sampling:   6%|▌         | 58/1000 [00:09<02:28,  6.36it/s]
+Sampling:   6%|▌         | 59/1000 [00:09<02:27,  6.39it/s]
+Sampling:   6%|▌         | 60/1000 [00:09<02:27,  6.39it/s]
+Sampling:   6%|▌         | 61/1000 [00:09<02:27,  6.38it/s]
+Sampling:   6%|▌         | 62/1000 [00:09<02:27,  6.38it/s]
+Sampling:   6%|▋         | 63/1000 [00:10<02:26,  6.38it/s]
+Sampling:   6%|▋         | 64/1000 [00:10<02:26,  6.40it/s]
+Sampling:   6%|▋         | 65/1000 [00:10<02:25,  6.43it/s]
+Sampling:   7%|▋         | 66/1000 [00:10<02:25,  6.43it/s]
+Sampling:   7%|▋         | 67/1000 [00:10<02:25,  6.39it/s]
+Sampling:   7%|▋         | 67/1000 [00:10<02:28,  6.27it/s]
+
+image https://live.staticflickr.com/4597/39367513121_573f341876_b.jpg
+image https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJsaWdodF9idWxiX2x5aW5nX2Zyb250LWltYWdlLWt5YmRhdGhzLmpwZw.jpg
+image https://live.staticflickr.com/133/419230831_3328c638d0_b.jpg
+image https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2FpYzE1NzIyMS1pbWFnZS5qcGc.jpg
+('reels/20261231-11-053632.mp4', 36.156)
